@@ -1,0 +1,5191 @@
+{
+  "calibration_sha256": "8ac8a50c855954d2178f28c202c44169b009cdd133476a1ff1d8cb30ffd58e56",
+  "choices": [
+    {
+      "context": "r000",
+      "policy": "burn",
+      "pool": "legacy",
+      "strategy": "legacy_acquire2"
+    },
+    {
+      "context": "r000",
+      "policy": "burn",
+      "pool": "expanded",
+      "strategy": "buy_p1_d2"
+    },
+    {
+      "context": "r000",
+      "policy": "breadth",
+      "pool": "legacy",
+      "strategy": "legacy_split4"
+    },
+    {
+      "context": "r000",
+      "policy": "breadth",
+      "pool": "expanded",
+      "strategy": "buy_p1_d4"
+    },
+    {
+      "context": "r000",
+      "policy": "qual5",
+      "pool": "legacy",
+      "strategy": "legacy_split4"
+    },
+    {
+      "context": "r000",
+      "policy": "qual5",
+      "pool": "expanded",
+      "strategy": "greedy_p3_d2_qual5"
+    },
+    {
+      "context": "r000",
+      "policy": "qual10",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r000",
+      "policy": "qual10",
+      "pool": "expanded",
+      "strategy": "cross_p3_d1_x13"
+    },
+    {
+      "context": "r000",
+      "policy": "weight_raw",
+      "pool": "legacy",
+      "strategy": "legacy_high_owner"
+    },
+    {
+      "context": "r000",
+      "policy": "weight_raw",
+      "pool": "expanded",
+      "strategy": "cross_p1_d1_x25"
+    },
+    {
+      "context": "r000",
+      "policy": "weight_cap1",
+      "pool": "legacy",
+      "strategy": "legacy_acquire2"
+    },
+    {
+      "context": "r000",
+      "policy": "weight_cap1",
+      "pool": "expanded",
+      "strategy": "buy_p1_d2"
+    },
+    {
+      "context": "r000",
+      "policy": "weight_cap3",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r000",
+      "policy": "weight_cap3",
+      "pool": "expanded",
+      "strategy": "cross_p1_d1_x25"
+    },
+    {
+      "context": "r000",
+      "policy": "weight_cap5",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r000",
+      "policy": "weight_cap5",
+      "pool": "expanded",
+      "strategy": "cross_p1_d1_x25"
+    },
+    {
+      "context": "r000",
+      "policy": "slots",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r000",
+      "policy": "slots",
+      "pool": "expanded",
+      "strategy": "buy_p6_d2"
+    },
+    {
+      "context": "r000",
+      "policy": "mix_q1_c3",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r000",
+      "policy": "mix_q1_c3",
+      "pool": "expanded",
+      "strategy": "cross_p1_d1_x25"
+    },
+    {
+      "context": "r000",
+      "policy": "mix_q1_c5",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r000",
+      "policy": "mix_q1_c5",
+      "pool": "expanded",
+      "strategy": "cross_p1_d1_x25"
+    },
+    {
+      "context": "r000",
+      "policy": "mix_q5_c3",
+      "pool": "legacy",
+      "strategy": "legacy_acquire2"
+    },
+    {
+      "context": "r000",
+      "policy": "mix_q5_c3",
+      "pool": "expanded",
+      "strategy": "buy_p1_d2"
+    },
+    {
+      "context": "r000",
+      "policy": "mix_q5_c5",
+      "pool": "legacy",
+      "strategy": "legacy_acquire2"
+    },
+    {
+      "context": "r000",
+      "policy": "mix_q5_c5",
+      "pool": "expanded",
+      "strategy": "buy_p1_d2"
+    },
+    {
+      "context": "r000",
+      "policy": "mix_q10_c3",
+      "pool": "legacy",
+      "strategy": "legacy_acquire2"
+    },
+    {
+      "context": "r000",
+      "policy": "mix_q10_c3",
+      "pool": "expanded",
+      "strategy": "buy_p1_d2"
+    },
+    {
+      "context": "r000",
+      "policy": "mix_q10_c5",
+      "pool": "legacy",
+      "strategy": "legacy_acquire2"
+    },
+    {
+      "context": "r000",
+      "policy": "mix_q10_c5",
+      "pool": "expanded",
+      "strategy": "buy_p1_d2"
+    },
+    {
+      "context": "r000",
+      "policy": "full_s1_2",
+      "pool": "legacy",
+      "strategy": "legacy_acquire2"
+    },
+    {
+      "context": "r000",
+      "policy": "full_s1_2",
+      "pool": "expanded",
+      "strategy": "buy_p1_d2"
+    },
+    {
+      "context": "r000",
+      "policy": "full_s1",
+      "pool": "legacy",
+      "strategy": "legacy_acquire2"
+    },
+    {
+      "context": "r000",
+      "policy": "full_s1",
+      "pool": "expanded",
+      "strategy": "buy_p1_d2"
+    },
+    {
+      "context": "r000",
+      "policy": "full_s2",
+      "pool": "legacy",
+      "strategy": "legacy_acquire2"
+    },
+    {
+      "context": "r000",
+      "policy": "full_s2",
+      "pool": "expanded",
+      "strategy": "buy_p1_d2"
+    },
+    {
+      "context": "r001",
+      "policy": "burn",
+      "pool": "legacy",
+      "strategy": "legacy_acquire2"
+    },
+    {
+      "context": "r001",
+      "policy": "burn",
+      "pool": "expanded",
+      "strategy": "buy_p1_d2"
+    },
+    {
+      "context": "r001",
+      "policy": "breadth",
+      "pool": "legacy",
+      "strategy": "legacy_split4"
+    },
+    {
+      "context": "r001",
+      "policy": "breadth",
+      "pool": "expanded",
+      "strategy": "buy_p1_d4"
+    },
+    {
+      "context": "r001",
+      "policy": "qual5",
+      "pool": "legacy",
+      "strategy": "legacy_split4"
+    },
+    {
+      "context": "r001",
+      "policy": "qual5",
+      "pool": "expanded",
+      "strategy": "greedy_p3_d2_qual5"
+    },
+    {
+      "context": "r001",
+      "policy": "qual10",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r001",
+      "policy": "qual10",
+      "pool": "expanded",
+      "strategy": "cross_p3_d1_x13"
+    },
+    {
+      "context": "r001",
+      "policy": "weight_raw",
+      "pool": "legacy",
+      "strategy": "legacy_high_owner"
+    },
+    {
+      "context": "r001",
+      "policy": "weight_raw",
+      "pool": "expanded",
+      "strategy": "cross_p1_d1_x25"
+    },
+    {
+      "context": "r001",
+      "policy": "weight_cap1",
+      "pool": "legacy",
+      "strategy": "legacy_acquire2"
+    },
+    {
+      "context": "r001",
+      "policy": "weight_cap1",
+      "pool": "expanded",
+      "strategy": "buy_p1_d2"
+    },
+    {
+      "context": "r001",
+      "policy": "weight_cap3",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r001",
+      "policy": "weight_cap3",
+      "pool": "expanded",
+      "strategy": "cross_p1_d1_x25"
+    },
+    {
+      "context": "r001",
+      "policy": "weight_cap5",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r001",
+      "policy": "weight_cap5",
+      "pool": "expanded",
+      "strategy": "cross_p1_d1_x25"
+    },
+    {
+      "context": "r001",
+      "policy": "slots",
+      "pool": "legacy",
+      "strategy": "legacy_slots4"
+    },
+    {
+      "context": "r001",
+      "policy": "slots",
+      "pool": "expanded",
+      "strategy": "slot_p3_s2"
+    },
+    {
+      "context": "r001",
+      "policy": "mix_q1_c3",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r001",
+      "policy": "mix_q1_c3",
+      "pool": "expanded",
+      "strategy": "cross_p1_d1_x25"
+    },
+    {
+      "context": "r001",
+      "policy": "mix_q1_c5",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r001",
+      "policy": "mix_q1_c5",
+      "pool": "expanded",
+      "strategy": "cross_p1_d1_x25"
+    },
+    {
+      "context": "r001",
+      "policy": "mix_q5_c3",
+      "pool": "legacy",
+      "strategy": "legacy_acquire2"
+    },
+    {
+      "context": "r001",
+      "policy": "mix_q5_c3",
+      "pool": "expanded",
+      "strategy": "buy_p1_d2"
+    },
+    {
+      "context": "r001",
+      "policy": "mix_q5_c5",
+      "pool": "legacy",
+      "strategy": "legacy_acquire2"
+    },
+    {
+      "context": "r001",
+      "policy": "mix_q5_c5",
+      "pool": "expanded",
+      "strategy": "buy_p1_d2"
+    },
+    {
+      "context": "r001",
+      "policy": "mix_q10_c3",
+      "pool": "legacy",
+      "strategy": "legacy_acquire2"
+    },
+    {
+      "context": "r001",
+      "policy": "mix_q10_c3",
+      "pool": "expanded",
+      "strategy": "buy_p1_d2"
+    },
+    {
+      "context": "r001",
+      "policy": "mix_q10_c5",
+      "pool": "legacy",
+      "strategy": "legacy_acquire2"
+    },
+    {
+      "context": "r001",
+      "policy": "mix_q10_c5",
+      "pool": "expanded",
+      "strategy": "buy_p1_d2"
+    },
+    {
+      "context": "r001",
+      "policy": "full_s1_2",
+      "pool": "legacy",
+      "strategy": "legacy_acquire2"
+    },
+    {
+      "context": "r001",
+      "policy": "full_s1_2",
+      "pool": "expanded",
+      "strategy": "cross_p1_d1_x25"
+    },
+    {
+      "context": "r001",
+      "policy": "full_s1",
+      "pool": "legacy",
+      "strategy": "legacy_acquire2"
+    },
+    {
+      "context": "r001",
+      "policy": "full_s1",
+      "pool": "expanded",
+      "strategy": "cross_p1_d1_x25"
+    },
+    {
+      "context": "r001",
+      "policy": "full_s2",
+      "pool": "legacy",
+      "strategy": "legacy_acquire2"
+    },
+    {
+      "context": "r001",
+      "policy": "full_s2",
+      "pool": "expanded",
+      "strategy": "cross_p1_d1_x25"
+    },
+    {
+      "context": "r002",
+      "policy": "burn",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r002",
+      "policy": "burn",
+      "pool": "expanded",
+      "strategy": "buy_p1_d2"
+    },
+    {
+      "context": "r002",
+      "policy": "breadth",
+      "pool": "legacy",
+      "strategy": "legacy_split4"
+    },
+    {
+      "context": "r002",
+      "policy": "breadth",
+      "pool": "expanded",
+      "strategy": "buy_p1_d4"
+    },
+    {
+      "context": "r002",
+      "policy": "qual5",
+      "pool": "legacy",
+      "strategy": "legacy_split4"
+    },
+    {
+      "context": "r002",
+      "policy": "qual5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r002",
+      "policy": "qual10",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r002",
+      "policy": "qual10",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r002",
+      "policy": "weight_raw",
+      "pool": "legacy",
+      "strategy": "legacy_high_owner"
+    },
+    {
+      "context": "r002",
+      "policy": "weight_raw",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r002",
+      "policy": "weight_cap1",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r002",
+      "policy": "weight_cap1",
+      "pool": "expanded",
+      "strategy": "buy_p1_d2"
+    },
+    {
+      "context": "r002",
+      "policy": "weight_cap3",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r002",
+      "policy": "weight_cap3",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r002",
+      "policy": "weight_cap5",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r002",
+      "policy": "weight_cap5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r002",
+      "policy": "slots",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r002",
+      "policy": "slots",
+      "pool": "expanded",
+      "strategy": "buy_p6_d2"
+    },
+    {
+      "context": "r002",
+      "policy": "mix_q1_c3",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r002",
+      "policy": "mix_q1_c3",
+      "pool": "expanded",
+      "strategy": "buy_p1_d2"
+    },
+    {
+      "context": "r002",
+      "policy": "mix_q1_c5",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r002",
+      "policy": "mix_q1_c5",
+      "pool": "expanded",
+      "strategy": "buy_p1_d2"
+    },
+    {
+      "context": "r002",
+      "policy": "mix_q5_c3",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r002",
+      "policy": "mix_q5_c3",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r002",
+      "policy": "mix_q5_c5",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r002",
+      "policy": "mix_q5_c5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r002",
+      "policy": "mix_q10_c3",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r002",
+      "policy": "mix_q10_c3",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r002",
+      "policy": "mix_q10_c5",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r002",
+      "policy": "mix_q10_c5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r002",
+      "policy": "full_s1_2",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r002",
+      "policy": "full_s1_2",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r002",
+      "policy": "full_s1",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r002",
+      "policy": "full_s1",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r002",
+      "policy": "full_s2",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r002",
+      "policy": "full_s2",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r003",
+      "policy": "burn",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r003",
+      "policy": "burn",
+      "pool": "expanded",
+      "strategy": "buy_p1_d2"
+    },
+    {
+      "context": "r003",
+      "policy": "breadth",
+      "pool": "legacy",
+      "strategy": "legacy_split4"
+    },
+    {
+      "context": "r003",
+      "policy": "breadth",
+      "pool": "expanded",
+      "strategy": "buy_p1_d4"
+    },
+    {
+      "context": "r003",
+      "policy": "qual5",
+      "pool": "legacy",
+      "strategy": "legacy_split4"
+    },
+    {
+      "context": "r003",
+      "policy": "qual5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r003",
+      "policy": "qual10",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r003",
+      "policy": "qual10",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r003",
+      "policy": "weight_raw",
+      "pool": "legacy",
+      "strategy": "legacy_high_owner"
+    },
+    {
+      "context": "r003",
+      "policy": "weight_raw",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r003",
+      "policy": "weight_cap1",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r003",
+      "policy": "weight_cap1",
+      "pool": "expanded",
+      "strategy": "buy_p1_d2"
+    },
+    {
+      "context": "r003",
+      "policy": "weight_cap3",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r003",
+      "policy": "weight_cap3",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r003",
+      "policy": "weight_cap5",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r003",
+      "policy": "weight_cap5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r003",
+      "policy": "slots",
+      "pool": "legacy",
+      "strategy": "legacy_slots4"
+    },
+    {
+      "context": "r003",
+      "policy": "slots",
+      "pool": "expanded",
+      "strategy": "slot_p3_s2"
+    },
+    {
+      "context": "r003",
+      "policy": "mix_q1_c3",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r003",
+      "policy": "mix_q1_c3",
+      "pool": "expanded",
+      "strategy": "buy_p1_d2"
+    },
+    {
+      "context": "r003",
+      "policy": "mix_q1_c5",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r003",
+      "policy": "mix_q1_c5",
+      "pool": "expanded",
+      "strategy": "buy_p1_d2"
+    },
+    {
+      "context": "r003",
+      "policy": "mix_q5_c3",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r003",
+      "policy": "mix_q5_c3",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r003",
+      "policy": "mix_q5_c5",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r003",
+      "policy": "mix_q5_c5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r003",
+      "policy": "mix_q10_c3",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r003",
+      "policy": "mix_q10_c3",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r003",
+      "policy": "mix_q10_c5",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r003",
+      "policy": "mix_q10_c5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r003",
+      "policy": "full_s1_2",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r003",
+      "policy": "full_s1_2",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r003",
+      "policy": "full_s1",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r003",
+      "policy": "full_s1",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r003",
+      "policy": "full_s2",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r003",
+      "policy": "full_s2",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r004",
+      "policy": "burn",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r004",
+      "policy": "burn",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r004",
+      "policy": "breadth",
+      "pool": "legacy",
+      "strategy": "legacy_split4"
+    },
+    {
+      "context": "r004",
+      "policy": "breadth",
+      "pool": "expanded",
+      "strategy": "buy_p3_d4"
+    },
+    {
+      "context": "r004",
+      "policy": "qual5",
+      "pool": "legacy",
+      "strategy": "legacy_split4"
+    },
+    {
+      "context": "r004",
+      "policy": "qual5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d4"
+    },
+    {
+      "context": "r004",
+      "policy": "qual10",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r004",
+      "policy": "qual10",
+      "pool": "expanded",
+      "strategy": "cross_p3_d1_x13"
+    },
+    {
+      "context": "r004",
+      "policy": "weight_raw",
+      "pool": "legacy",
+      "strategy": "legacy_high_owner"
+    },
+    {
+      "context": "r004",
+      "policy": "weight_raw",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r004",
+      "policy": "weight_cap1",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r004",
+      "policy": "weight_cap1",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r004",
+      "policy": "weight_cap3",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r004",
+      "policy": "weight_cap3",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r004",
+      "policy": "weight_cap5",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r004",
+      "policy": "weight_cap5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r004",
+      "policy": "slots",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r004",
+      "policy": "slots",
+      "pool": "expanded",
+      "strategy": "cross_p6_d1_x13"
+    },
+    {
+      "context": "r004",
+      "policy": "mix_q1_c3",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r004",
+      "policy": "mix_q1_c3",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r004",
+      "policy": "mix_q1_c5",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r004",
+      "policy": "mix_q1_c5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r004",
+      "policy": "mix_q5_c3",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r004",
+      "policy": "mix_q5_c3",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r004",
+      "policy": "mix_q5_c5",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r004",
+      "policy": "mix_q5_c5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r004",
+      "policy": "mix_q10_c3",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r004",
+      "policy": "mix_q10_c3",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r004",
+      "policy": "mix_q10_c5",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r004",
+      "policy": "mix_q10_c5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r004",
+      "policy": "full_s1_2",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r004",
+      "policy": "full_s1_2",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r004",
+      "policy": "full_s1",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r004",
+      "policy": "full_s1",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r004",
+      "policy": "full_s2",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r004",
+      "policy": "full_s2",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r005",
+      "policy": "burn",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r005",
+      "policy": "burn",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r005",
+      "policy": "breadth",
+      "pool": "legacy",
+      "strategy": "legacy_split4"
+    },
+    {
+      "context": "r005",
+      "policy": "breadth",
+      "pool": "expanded",
+      "strategy": "buy_p3_d4"
+    },
+    {
+      "context": "r005",
+      "policy": "qual5",
+      "pool": "legacy",
+      "strategy": "legacy_split4"
+    },
+    {
+      "context": "r005",
+      "policy": "qual5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d4"
+    },
+    {
+      "context": "r005",
+      "policy": "qual10",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r005",
+      "policy": "qual10",
+      "pool": "expanded",
+      "strategy": "cross_p3_d1_x13"
+    },
+    {
+      "context": "r005",
+      "policy": "weight_raw",
+      "pool": "legacy",
+      "strategy": "legacy_high_owner"
+    },
+    {
+      "context": "r005",
+      "policy": "weight_raw",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r005",
+      "policy": "weight_cap1",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r005",
+      "policy": "weight_cap1",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r005",
+      "policy": "weight_cap3",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r005",
+      "policy": "weight_cap3",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r005",
+      "policy": "weight_cap5",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r005",
+      "policy": "weight_cap5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r005",
+      "policy": "slots",
+      "pool": "legacy",
+      "strategy": "legacy_slots4"
+    },
+    {
+      "context": "r005",
+      "policy": "slots",
+      "pool": "expanded",
+      "strategy": "slot_p3_s2"
+    },
+    {
+      "context": "r005",
+      "policy": "mix_q1_c3",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r005",
+      "policy": "mix_q1_c3",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r005",
+      "policy": "mix_q1_c5",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r005",
+      "policy": "mix_q1_c5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r005",
+      "policy": "mix_q5_c3",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r005",
+      "policy": "mix_q5_c3",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r005",
+      "policy": "mix_q5_c5",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r005",
+      "policy": "mix_q5_c5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r005",
+      "policy": "mix_q10_c3",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r005",
+      "policy": "mix_q10_c3",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r005",
+      "policy": "mix_q10_c5",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r005",
+      "policy": "mix_q10_c5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r005",
+      "policy": "full_s1_2",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r005",
+      "policy": "full_s1_2",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r005",
+      "policy": "full_s1",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r005",
+      "policy": "full_s1",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r005",
+      "policy": "full_s2",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r005",
+      "policy": "full_s2",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r006",
+      "policy": "burn",
+      "pool": "legacy",
+      "strategy": "legacy_acquire2"
+    },
+    {
+      "context": "r006",
+      "policy": "burn",
+      "pool": "expanded",
+      "strategy": "buy_p1_d2"
+    },
+    {
+      "context": "r006",
+      "policy": "breadth",
+      "pool": "legacy",
+      "strategy": "legacy_split4"
+    },
+    {
+      "context": "r006",
+      "policy": "breadth",
+      "pool": "expanded",
+      "strategy": "buy_p1_d4"
+    },
+    {
+      "context": "r006",
+      "policy": "qual5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r006",
+      "policy": "qual5",
+      "pool": "expanded",
+      "strategy": "greedy_p3_d2_qual5"
+    },
+    {
+      "context": "r006",
+      "policy": "qual10",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r006",
+      "policy": "qual10",
+      "pool": "expanded",
+      "strategy": "cross_p3_d1_x13"
+    },
+    {
+      "context": "r006",
+      "policy": "weight_raw",
+      "pool": "legacy",
+      "strategy": "legacy_high_owner"
+    },
+    {
+      "context": "r006",
+      "policy": "weight_raw",
+      "pool": "expanded",
+      "strategy": "greedy_p3_d2_mix_q10_c5"
+    },
+    {
+      "context": "r006",
+      "policy": "weight_cap1",
+      "pool": "legacy",
+      "strategy": "legacy_acquire2"
+    },
+    {
+      "context": "r006",
+      "policy": "weight_cap1",
+      "pool": "expanded",
+      "strategy": "buy_p1_d2"
+    },
+    {
+      "context": "r006",
+      "policy": "weight_cap3",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r006",
+      "policy": "weight_cap3",
+      "pool": "expanded",
+      "strategy": "greedy_p3_d2_weight_cap3"
+    },
+    {
+      "context": "r006",
+      "policy": "weight_cap5",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r006",
+      "policy": "weight_cap5",
+      "pool": "expanded",
+      "strategy": "greedy_p3_d2_mix_q10_c5"
+    },
+    {
+      "context": "r006",
+      "policy": "slots",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r006",
+      "policy": "slots",
+      "pool": "expanded",
+      "strategy": "buy_p6_d2"
+    },
+    {
+      "context": "r006",
+      "policy": "mix_q1_c3",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r006",
+      "policy": "mix_q1_c3",
+      "pool": "expanded",
+      "strategy": "cross_p1_d1_x25"
+    },
+    {
+      "context": "r006",
+      "policy": "mix_q1_c5",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r006",
+      "policy": "mix_q1_c5",
+      "pool": "expanded",
+      "strategy": "cross_p1_d1_x25"
+    },
+    {
+      "context": "r006",
+      "policy": "mix_q5_c3",
+      "pool": "legacy",
+      "strategy": "legacy_acquire2"
+    },
+    {
+      "context": "r006",
+      "policy": "mix_q5_c3",
+      "pool": "expanded",
+      "strategy": "cross_p3_d1_x25"
+    },
+    {
+      "context": "r006",
+      "policy": "mix_q5_c5",
+      "pool": "legacy",
+      "strategy": "legacy_acquire2"
+    },
+    {
+      "context": "r006",
+      "policy": "mix_q5_c5",
+      "pool": "expanded",
+      "strategy": "cross_p3_d1_x25"
+    },
+    {
+      "context": "r006",
+      "policy": "mix_q10_c3",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r006",
+      "policy": "mix_q10_c3",
+      "pool": "expanded",
+      "strategy": "greedy_p3_d2_mix_q10_c3"
+    },
+    {
+      "context": "r006",
+      "policy": "mix_q10_c5",
+      "pool": "legacy",
+      "strategy": "legacy_acquire2"
+    },
+    {
+      "context": "r006",
+      "policy": "mix_q10_c5",
+      "pool": "expanded",
+      "strategy": "greedy_p3_d2_mix_q10_c5"
+    },
+    {
+      "context": "r006",
+      "policy": "full_s1_2",
+      "pool": "legacy",
+      "strategy": "legacy_acquire2"
+    },
+    {
+      "context": "r006",
+      "policy": "full_s1_2",
+      "pool": "expanded",
+      "strategy": "cross_p3_d1_x25"
+    },
+    {
+      "context": "r006",
+      "policy": "full_s1",
+      "pool": "legacy",
+      "strategy": "legacy_acquire2"
+    },
+    {
+      "context": "r006",
+      "policy": "full_s1",
+      "pool": "expanded",
+      "strategy": "cross_p3_d1_x25"
+    },
+    {
+      "context": "r006",
+      "policy": "full_s2",
+      "pool": "legacy",
+      "strategy": "legacy_acquire2"
+    },
+    {
+      "context": "r006",
+      "policy": "full_s2",
+      "pool": "expanded",
+      "strategy": "cross_p3_d1_x25"
+    },
+    {
+      "context": "r007",
+      "policy": "burn",
+      "pool": "legacy",
+      "strategy": "legacy_acquire2"
+    },
+    {
+      "context": "r007",
+      "policy": "burn",
+      "pool": "expanded",
+      "strategy": "buy_p1_d2"
+    },
+    {
+      "context": "r007",
+      "policy": "breadth",
+      "pool": "legacy",
+      "strategy": "legacy_split4"
+    },
+    {
+      "context": "r007",
+      "policy": "breadth",
+      "pool": "expanded",
+      "strategy": "buy_p1_d4"
+    },
+    {
+      "context": "r007",
+      "policy": "qual5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r007",
+      "policy": "qual5",
+      "pool": "expanded",
+      "strategy": "greedy_p3_d2_qual5"
+    },
+    {
+      "context": "r007",
+      "policy": "qual10",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r007",
+      "policy": "qual10",
+      "pool": "expanded",
+      "strategy": "cross_p3_d1_x13"
+    },
+    {
+      "context": "r007",
+      "policy": "weight_raw",
+      "pool": "legacy",
+      "strategy": "legacy_high_owner"
+    },
+    {
+      "context": "r007",
+      "policy": "weight_raw",
+      "pool": "expanded",
+      "strategy": "greedy_p3_d2_mix_q10_c5"
+    },
+    {
+      "context": "r007",
+      "policy": "weight_cap1",
+      "pool": "legacy",
+      "strategy": "legacy_acquire2"
+    },
+    {
+      "context": "r007",
+      "policy": "weight_cap1",
+      "pool": "expanded",
+      "strategy": "buy_p1_d2"
+    },
+    {
+      "context": "r007",
+      "policy": "weight_cap3",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r007",
+      "policy": "weight_cap3",
+      "pool": "expanded",
+      "strategy": "greedy_p3_d2_weight_cap3"
+    },
+    {
+      "context": "r007",
+      "policy": "weight_cap5",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r007",
+      "policy": "weight_cap5",
+      "pool": "expanded",
+      "strategy": "greedy_p3_d2_mix_q10_c5"
+    },
+    {
+      "context": "r007",
+      "policy": "slots",
+      "pool": "legacy",
+      "strategy": "legacy_slots4"
+    },
+    {
+      "context": "r007",
+      "policy": "slots",
+      "pool": "expanded",
+      "strategy": "slot_p3_s2"
+    },
+    {
+      "context": "r007",
+      "policy": "mix_q1_c3",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r007",
+      "policy": "mix_q1_c3",
+      "pool": "expanded",
+      "strategy": "cross_p1_d1_x25"
+    },
+    {
+      "context": "r007",
+      "policy": "mix_q1_c5",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r007",
+      "policy": "mix_q1_c5",
+      "pool": "expanded",
+      "strategy": "cross_p1_d1_x25"
+    },
+    {
+      "context": "r007",
+      "policy": "mix_q5_c3",
+      "pool": "legacy",
+      "strategy": "legacy_acquire2"
+    },
+    {
+      "context": "r007",
+      "policy": "mix_q5_c3",
+      "pool": "expanded",
+      "strategy": "cross_p3_d1_x25"
+    },
+    {
+      "context": "r007",
+      "policy": "mix_q5_c5",
+      "pool": "legacy",
+      "strategy": "legacy_acquire2"
+    },
+    {
+      "context": "r007",
+      "policy": "mix_q5_c5",
+      "pool": "expanded",
+      "strategy": "cross_p3_d1_x25"
+    },
+    {
+      "context": "r007",
+      "policy": "mix_q10_c3",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r007",
+      "policy": "mix_q10_c3",
+      "pool": "expanded",
+      "strategy": "greedy_p3_d2_mix_q10_c3"
+    },
+    {
+      "context": "r007",
+      "policy": "mix_q10_c5",
+      "pool": "legacy",
+      "strategy": "legacy_acquire2"
+    },
+    {
+      "context": "r007",
+      "policy": "mix_q10_c5",
+      "pool": "expanded",
+      "strategy": "greedy_p3_d2_mix_q10_c5"
+    },
+    {
+      "context": "r007",
+      "policy": "full_s1_2",
+      "pool": "legacy",
+      "strategy": "legacy_acquire2"
+    },
+    {
+      "context": "r007",
+      "policy": "full_s1_2",
+      "pool": "expanded",
+      "strategy": "cross_p3_d1_x25"
+    },
+    {
+      "context": "r007",
+      "policy": "full_s1",
+      "pool": "legacy",
+      "strategy": "legacy_acquire2"
+    },
+    {
+      "context": "r007",
+      "policy": "full_s1",
+      "pool": "expanded",
+      "strategy": "greedy_p3_d2_mix_q10_c5"
+    },
+    {
+      "context": "r007",
+      "policy": "full_s2",
+      "pool": "legacy",
+      "strategy": "legacy_acquire2"
+    },
+    {
+      "context": "r007",
+      "policy": "full_s2",
+      "pool": "expanded",
+      "strategy": "cross_p1_d1_x25"
+    },
+    {
+      "context": "r008",
+      "policy": "burn",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r008",
+      "policy": "burn",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r008",
+      "policy": "breadth",
+      "pool": "legacy",
+      "strategy": "legacy_split4"
+    },
+    {
+      "context": "r008",
+      "policy": "breadth",
+      "pool": "expanded",
+      "strategy": "buy_p1_d4"
+    },
+    {
+      "context": "r008",
+      "policy": "qual5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r008",
+      "policy": "qual5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r008",
+      "policy": "qual10",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r008",
+      "policy": "qual10",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r008",
+      "policy": "weight_raw",
+      "pool": "legacy",
+      "strategy": "legacy_high_owner"
+    },
+    {
+      "context": "r008",
+      "policy": "weight_raw",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r008",
+      "policy": "weight_cap1",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r008",
+      "policy": "weight_cap1",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r008",
+      "policy": "weight_cap3",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r008",
+      "policy": "weight_cap3",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r008",
+      "policy": "weight_cap5",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r008",
+      "policy": "weight_cap5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r008",
+      "policy": "slots",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r008",
+      "policy": "slots",
+      "pool": "expanded",
+      "strategy": "buy_p6_d2"
+    },
+    {
+      "context": "r008",
+      "policy": "mix_q1_c3",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r008",
+      "policy": "mix_q1_c3",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r008",
+      "policy": "mix_q1_c5",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r008",
+      "policy": "mix_q1_c5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r008",
+      "policy": "mix_q5_c3",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r008",
+      "policy": "mix_q5_c3",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r008",
+      "policy": "mix_q5_c5",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r008",
+      "policy": "mix_q5_c5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r008",
+      "policy": "mix_q10_c3",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r008",
+      "policy": "mix_q10_c3",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r008",
+      "policy": "mix_q10_c5",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r008",
+      "policy": "mix_q10_c5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r008",
+      "policy": "full_s1_2",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r008",
+      "policy": "full_s1_2",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r008",
+      "policy": "full_s1",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r008",
+      "policy": "full_s1",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r008",
+      "policy": "full_s2",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r008",
+      "policy": "full_s2",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r009",
+      "policy": "burn",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r009",
+      "policy": "burn",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r009",
+      "policy": "breadth",
+      "pool": "legacy",
+      "strategy": "legacy_split4"
+    },
+    {
+      "context": "r009",
+      "policy": "breadth",
+      "pool": "expanded",
+      "strategy": "buy_p1_d4"
+    },
+    {
+      "context": "r009",
+      "policy": "qual5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r009",
+      "policy": "qual5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r009",
+      "policy": "qual10",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r009",
+      "policy": "qual10",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r009",
+      "policy": "weight_raw",
+      "pool": "legacy",
+      "strategy": "legacy_high_owner"
+    },
+    {
+      "context": "r009",
+      "policy": "weight_raw",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r009",
+      "policy": "weight_cap1",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r009",
+      "policy": "weight_cap1",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r009",
+      "policy": "weight_cap3",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r009",
+      "policy": "weight_cap3",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r009",
+      "policy": "weight_cap5",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r009",
+      "policy": "weight_cap5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r009",
+      "policy": "slots",
+      "pool": "legacy",
+      "strategy": "legacy_slots4"
+    },
+    {
+      "context": "r009",
+      "policy": "slots",
+      "pool": "expanded",
+      "strategy": "slot_p3_s2"
+    },
+    {
+      "context": "r009",
+      "policy": "mix_q1_c3",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r009",
+      "policy": "mix_q1_c3",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r009",
+      "policy": "mix_q1_c5",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r009",
+      "policy": "mix_q1_c5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r009",
+      "policy": "mix_q5_c3",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r009",
+      "policy": "mix_q5_c3",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r009",
+      "policy": "mix_q5_c5",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r009",
+      "policy": "mix_q5_c5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r009",
+      "policy": "mix_q10_c3",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r009",
+      "policy": "mix_q10_c3",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r009",
+      "policy": "mix_q10_c5",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r009",
+      "policy": "mix_q10_c5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r009",
+      "policy": "full_s1_2",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r009",
+      "policy": "full_s1_2",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r009",
+      "policy": "full_s1",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r009",
+      "policy": "full_s1",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r009",
+      "policy": "full_s2",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r009",
+      "policy": "full_s2",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r010",
+      "policy": "burn",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r010",
+      "policy": "burn",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r010",
+      "policy": "breadth",
+      "pool": "legacy",
+      "strategy": "legacy_split4"
+    },
+    {
+      "context": "r010",
+      "policy": "breadth",
+      "pool": "expanded",
+      "strategy": "buy_p3_d4"
+    },
+    {
+      "context": "r010",
+      "policy": "qual5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r010",
+      "policy": "qual5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d4"
+    },
+    {
+      "context": "r010",
+      "policy": "qual10",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r010",
+      "policy": "qual10",
+      "pool": "expanded",
+      "strategy": "cross_p3_d1_x13"
+    },
+    {
+      "context": "r010",
+      "policy": "weight_raw",
+      "pool": "legacy",
+      "strategy": "legacy_high_owner"
+    },
+    {
+      "context": "r010",
+      "policy": "weight_raw",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r010",
+      "policy": "weight_cap1",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r010",
+      "policy": "weight_cap1",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r010",
+      "policy": "weight_cap3",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r010",
+      "policy": "weight_cap3",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r010",
+      "policy": "weight_cap5",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r010",
+      "policy": "weight_cap5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r010",
+      "policy": "slots",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r010",
+      "policy": "slots",
+      "pool": "expanded",
+      "strategy": "cross_p6_d1_x13"
+    },
+    {
+      "context": "r010",
+      "policy": "mix_q1_c3",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r010",
+      "policy": "mix_q1_c3",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r010",
+      "policy": "mix_q1_c5",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r010",
+      "policy": "mix_q1_c5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r010",
+      "policy": "mix_q5_c3",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r010",
+      "policy": "mix_q5_c3",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r010",
+      "policy": "mix_q5_c5",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r010",
+      "policy": "mix_q5_c5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r010",
+      "policy": "mix_q10_c3",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r010",
+      "policy": "mix_q10_c3",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r010",
+      "policy": "mix_q10_c5",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r010",
+      "policy": "mix_q10_c5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r010",
+      "policy": "full_s1_2",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r010",
+      "policy": "full_s1_2",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r010",
+      "policy": "full_s1",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r010",
+      "policy": "full_s1",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r010",
+      "policy": "full_s2",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r010",
+      "policy": "full_s2",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r011",
+      "policy": "burn",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r011",
+      "policy": "burn",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r011",
+      "policy": "breadth",
+      "pool": "legacy",
+      "strategy": "legacy_split4"
+    },
+    {
+      "context": "r011",
+      "policy": "breadth",
+      "pool": "expanded",
+      "strategy": "buy_p3_d4"
+    },
+    {
+      "context": "r011",
+      "policy": "qual5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r011",
+      "policy": "qual5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d4"
+    },
+    {
+      "context": "r011",
+      "policy": "qual10",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r011",
+      "policy": "qual10",
+      "pool": "expanded",
+      "strategy": "cross_p3_d1_x13"
+    },
+    {
+      "context": "r011",
+      "policy": "weight_raw",
+      "pool": "legacy",
+      "strategy": "legacy_high_owner"
+    },
+    {
+      "context": "r011",
+      "policy": "weight_raw",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r011",
+      "policy": "weight_cap1",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r011",
+      "policy": "weight_cap1",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r011",
+      "policy": "weight_cap3",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r011",
+      "policy": "weight_cap3",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r011",
+      "policy": "weight_cap5",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r011",
+      "policy": "weight_cap5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r011",
+      "policy": "slots",
+      "pool": "legacy",
+      "strategy": "legacy_slots4"
+    },
+    {
+      "context": "r011",
+      "policy": "slots",
+      "pool": "expanded",
+      "strategy": "slot_p3_s2"
+    },
+    {
+      "context": "r011",
+      "policy": "mix_q1_c3",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r011",
+      "policy": "mix_q1_c3",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r011",
+      "policy": "mix_q1_c5",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r011",
+      "policy": "mix_q1_c5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r011",
+      "policy": "mix_q5_c3",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r011",
+      "policy": "mix_q5_c3",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r011",
+      "policy": "mix_q5_c5",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r011",
+      "policy": "mix_q5_c5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r011",
+      "policy": "mix_q10_c3",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r011",
+      "policy": "mix_q10_c3",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r011",
+      "policy": "mix_q10_c5",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r011",
+      "policy": "mix_q10_c5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r011",
+      "policy": "full_s1_2",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r011",
+      "policy": "full_s1_2",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r011",
+      "policy": "full_s1",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r011",
+      "policy": "full_s1",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r011",
+      "policy": "full_s2",
+      "pool": "legacy",
+      "strategy": "legacy_late_topup"
+    },
+    {
+      "context": "r011",
+      "policy": "full_s2",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r012",
+      "policy": "burn",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r012",
+      "policy": "burn",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r012",
+      "policy": "breadth",
+      "pool": "legacy",
+      "strategy": "legacy_dust8"
+    },
+    {
+      "context": "r012",
+      "policy": "breadth",
+      "pool": "expanded",
+      "strategy": "greedy_p6_d4_breadth"
+    },
+    {
+      "context": "r012",
+      "policy": "qual5",
+      "pool": "legacy",
+      "strategy": "legacy_split4"
+    },
+    {
+      "context": "r012",
+      "policy": "qual5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d4"
+    },
+    {
+      "context": "r012",
+      "policy": "qual10",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r012",
+      "policy": "qual10",
+      "pool": "expanded",
+      "strategy": "greedy_p3_d2_qual10"
+    },
+    {
+      "context": "r012",
+      "policy": "weight_raw",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r012",
+      "policy": "weight_raw",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r012",
+      "policy": "weight_cap1",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r012",
+      "policy": "weight_cap1",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r012",
+      "policy": "weight_cap3",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r012",
+      "policy": "weight_cap3",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r012",
+      "policy": "weight_cap5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r012",
+      "policy": "weight_cap5",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r012",
+      "policy": "slots",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r012",
+      "policy": "slots",
+      "pool": "expanded",
+      "strategy": "greedy_p6_d4_slots"
+    },
+    {
+      "context": "r012",
+      "policy": "mix_q1_c3",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r012",
+      "policy": "mix_q1_c3",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r012",
+      "policy": "mix_q1_c5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r012",
+      "policy": "mix_q1_c5",
+      "pool": "expanded",
+      "strategy": "topup_p3_before"
+    },
+    {
+      "context": "r012",
+      "policy": "mix_q5_c3",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r012",
+      "policy": "mix_q5_c3",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r012",
+      "policy": "mix_q5_c5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r012",
+      "policy": "mix_q5_c5",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r012",
+      "policy": "mix_q10_c3",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r012",
+      "policy": "mix_q10_c3",
+      "pool": "expanded",
+      "strategy": "greedy_p3_d2_mix_q1_c5"
+    },
+    {
+      "context": "r012",
+      "policy": "mix_q10_c5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r012",
+      "policy": "mix_q10_c5",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r012",
+      "policy": "full_s1_2",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r012",
+      "policy": "full_s1_2",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r012",
+      "policy": "full_s1",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r012",
+      "policy": "full_s1",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r012",
+      "policy": "full_s2",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r012",
+      "policy": "full_s2",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r013",
+      "policy": "burn",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r013",
+      "policy": "burn",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r013",
+      "policy": "breadth",
+      "pool": "legacy",
+      "strategy": "legacy_dust8"
+    },
+    {
+      "context": "r013",
+      "policy": "breadth",
+      "pool": "expanded",
+      "strategy": "greedy_p6_d4_breadth"
+    },
+    {
+      "context": "r013",
+      "policy": "qual5",
+      "pool": "legacy",
+      "strategy": "legacy_split4"
+    },
+    {
+      "context": "r013",
+      "policy": "qual5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d4"
+    },
+    {
+      "context": "r013",
+      "policy": "qual10",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r013",
+      "policy": "qual10",
+      "pool": "expanded",
+      "strategy": "greedy_p3_d2_qual10"
+    },
+    {
+      "context": "r013",
+      "policy": "weight_raw",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r013",
+      "policy": "weight_raw",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r013",
+      "policy": "weight_cap1",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r013",
+      "policy": "weight_cap1",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r013",
+      "policy": "weight_cap3",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r013",
+      "policy": "weight_cap3",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r013",
+      "policy": "weight_cap5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r013",
+      "policy": "weight_cap5",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r013",
+      "policy": "slots",
+      "pool": "legacy",
+      "strategy": "legacy_slots4"
+    },
+    {
+      "context": "r013",
+      "policy": "slots",
+      "pool": "expanded",
+      "strategy": "slot_p3_s4"
+    },
+    {
+      "context": "r013",
+      "policy": "mix_q1_c3",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r013",
+      "policy": "mix_q1_c3",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r013",
+      "policy": "mix_q1_c5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r013",
+      "policy": "mix_q1_c5",
+      "pool": "expanded",
+      "strategy": "topup_p3_before"
+    },
+    {
+      "context": "r013",
+      "policy": "mix_q5_c3",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r013",
+      "policy": "mix_q5_c3",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r013",
+      "policy": "mix_q5_c5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r013",
+      "policy": "mix_q5_c5",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r013",
+      "policy": "mix_q10_c3",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r013",
+      "policy": "mix_q10_c3",
+      "pool": "expanded",
+      "strategy": "greedy_p3_d2_mix_q1_c5"
+    },
+    {
+      "context": "r013",
+      "policy": "mix_q10_c5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r013",
+      "policy": "mix_q10_c5",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r013",
+      "policy": "full_s1_2",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r013",
+      "policy": "full_s1_2",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r013",
+      "policy": "full_s1",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r013",
+      "policy": "full_s1",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r013",
+      "policy": "full_s2",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r013",
+      "policy": "full_s2",
+      "pool": "expanded",
+      "strategy": "cross_p3_d1_x13"
+    },
+    {
+      "context": "r014",
+      "policy": "burn",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r014",
+      "policy": "burn",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r014",
+      "policy": "breadth",
+      "pool": "legacy",
+      "strategy": "legacy_dust8"
+    },
+    {
+      "context": "r014",
+      "policy": "breadth",
+      "pool": "expanded",
+      "strategy": "greedy_p6_d4_breadth"
+    },
+    {
+      "context": "r014",
+      "policy": "qual5",
+      "pool": "legacy",
+      "strategy": "legacy_split4"
+    },
+    {
+      "context": "r014",
+      "policy": "qual5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d4"
+    },
+    {
+      "context": "r014",
+      "policy": "qual10",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r014",
+      "policy": "qual10",
+      "pool": "expanded",
+      "strategy": "greedy_p3_d2_qual10"
+    },
+    {
+      "context": "r014",
+      "policy": "weight_raw",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r014",
+      "policy": "weight_raw",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r014",
+      "policy": "weight_cap1",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r014",
+      "policy": "weight_cap1",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r014",
+      "policy": "weight_cap3",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r014",
+      "policy": "weight_cap3",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r014",
+      "policy": "weight_cap5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r014",
+      "policy": "weight_cap5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r014",
+      "policy": "slots",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r014",
+      "policy": "slots",
+      "pool": "expanded",
+      "strategy": "greedy_p6_d4_slots"
+    },
+    {
+      "context": "r014",
+      "policy": "mix_q1_c3",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r014",
+      "policy": "mix_q1_c3",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r014",
+      "policy": "mix_q1_c5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r014",
+      "policy": "mix_q1_c5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r014",
+      "policy": "mix_q5_c3",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r014",
+      "policy": "mix_q5_c3",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r014",
+      "policy": "mix_q5_c5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r014",
+      "policy": "mix_q5_c5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r014",
+      "policy": "mix_q10_c3",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r014",
+      "policy": "mix_q10_c3",
+      "pool": "expanded",
+      "strategy": "greedy_p3_d2_mix_q1_c5"
+    },
+    {
+      "context": "r014",
+      "policy": "mix_q10_c5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r014",
+      "policy": "mix_q10_c5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r014",
+      "policy": "full_s1_2",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r014",
+      "policy": "full_s1_2",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r014",
+      "policy": "full_s1",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r014",
+      "policy": "full_s1",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r014",
+      "policy": "full_s2",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r014",
+      "policy": "full_s2",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r015",
+      "policy": "burn",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r015",
+      "policy": "burn",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r015",
+      "policy": "breadth",
+      "pool": "legacy",
+      "strategy": "legacy_dust8"
+    },
+    {
+      "context": "r015",
+      "policy": "breadth",
+      "pool": "expanded",
+      "strategy": "greedy_p6_d4_breadth"
+    },
+    {
+      "context": "r015",
+      "policy": "qual5",
+      "pool": "legacy",
+      "strategy": "legacy_split4"
+    },
+    {
+      "context": "r015",
+      "policy": "qual5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d4"
+    },
+    {
+      "context": "r015",
+      "policy": "qual10",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r015",
+      "policy": "qual10",
+      "pool": "expanded",
+      "strategy": "greedy_p3_d2_qual10"
+    },
+    {
+      "context": "r015",
+      "policy": "weight_raw",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r015",
+      "policy": "weight_raw",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r015",
+      "policy": "weight_cap1",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r015",
+      "policy": "weight_cap1",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r015",
+      "policy": "weight_cap3",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r015",
+      "policy": "weight_cap3",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r015",
+      "policy": "weight_cap5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r015",
+      "policy": "weight_cap5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r015",
+      "policy": "slots",
+      "pool": "legacy",
+      "strategy": "legacy_slots4"
+    },
+    {
+      "context": "r015",
+      "policy": "slots",
+      "pool": "expanded",
+      "strategy": "slot_p3_s4"
+    },
+    {
+      "context": "r015",
+      "policy": "mix_q1_c3",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r015",
+      "policy": "mix_q1_c3",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r015",
+      "policy": "mix_q1_c5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r015",
+      "policy": "mix_q1_c5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r015",
+      "policy": "mix_q5_c3",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r015",
+      "policy": "mix_q5_c3",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r015",
+      "policy": "mix_q5_c5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r015",
+      "policy": "mix_q5_c5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r015",
+      "policy": "mix_q10_c3",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r015",
+      "policy": "mix_q10_c3",
+      "pool": "expanded",
+      "strategy": "greedy_p3_d2_mix_q1_c5"
+    },
+    {
+      "context": "r015",
+      "policy": "mix_q10_c5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r015",
+      "policy": "mix_q10_c5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r015",
+      "policy": "full_s1_2",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r015",
+      "policy": "full_s1_2",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r015",
+      "policy": "full_s1",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r015",
+      "policy": "full_s1",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r015",
+      "policy": "full_s2",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r015",
+      "policy": "full_s2",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r016",
+      "policy": "burn",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r016",
+      "policy": "burn",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r016",
+      "policy": "breadth",
+      "pool": "legacy",
+      "strategy": "legacy_dust8"
+    },
+    {
+      "context": "r016",
+      "policy": "breadth",
+      "pool": "expanded",
+      "strategy": "greedy_p6_d4_breadth"
+    },
+    {
+      "context": "r016",
+      "policy": "qual5",
+      "pool": "legacy",
+      "strategy": "legacy_split4"
+    },
+    {
+      "context": "r016",
+      "policy": "qual5",
+      "pool": "expanded",
+      "strategy": "cross_p3_d4_x13"
+    },
+    {
+      "context": "r016",
+      "policy": "qual10",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r016",
+      "policy": "qual10",
+      "pool": "expanded",
+      "strategy": "greedy_p3_d2_qual10"
+    },
+    {
+      "context": "r016",
+      "policy": "weight_raw",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r016",
+      "policy": "weight_raw",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r016",
+      "policy": "weight_cap1",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r016",
+      "policy": "weight_cap1",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r016",
+      "policy": "weight_cap3",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r016",
+      "policy": "weight_cap3",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r016",
+      "policy": "weight_cap5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r016",
+      "policy": "weight_cap5",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r016",
+      "policy": "slots",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r016",
+      "policy": "slots",
+      "pool": "expanded",
+      "strategy": "greedy_p6_d4_slots"
+    },
+    {
+      "context": "r016",
+      "policy": "mix_q1_c3",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r016",
+      "policy": "mix_q1_c3",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r016",
+      "policy": "mix_q1_c5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r016",
+      "policy": "mix_q1_c5",
+      "pool": "expanded",
+      "strategy": "topup_p3_before"
+    },
+    {
+      "context": "r016",
+      "policy": "mix_q5_c3",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r016",
+      "policy": "mix_q5_c3",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r016",
+      "policy": "mix_q5_c5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r016",
+      "policy": "mix_q5_c5",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r016",
+      "policy": "mix_q10_c3",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r016",
+      "policy": "mix_q10_c3",
+      "pool": "expanded",
+      "strategy": "greedy_p3_d2_mix_q1_c5"
+    },
+    {
+      "context": "r016",
+      "policy": "mix_q10_c5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r016",
+      "policy": "mix_q10_c5",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r016",
+      "policy": "full_s1_2",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r016",
+      "policy": "full_s1_2",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r016",
+      "policy": "full_s1",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r016",
+      "policy": "full_s1",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r016",
+      "policy": "full_s2",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r016",
+      "policy": "full_s2",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r017",
+      "policy": "burn",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r017",
+      "policy": "burn",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r017",
+      "policy": "breadth",
+      "pool": "legacy",
+      "strategy": "legacy_dust8"
+    },
+    {
+      "context": "r017",
+      "policy": "breadth",
+      "pool": "expanded",
+      "strategy": "greedy_p6_d4_breadth"
+    },
+    {
+      "context": "r017",
+      "policy": "qual5",
+      "pool": "legacy",
+      "strategy": "legacy_split4"
+    },
+    {
+      "context": "r017",
+      "policy": "qual5",
+      "pool": "expanded",
+      "strategy": "cross_p3_d4_x13"
+    },
+    {
+      "context": "r017",
+      "policy": "qual10",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r017",
+      "policy": "qual10",
+      "pool": "expanded",
+      "strategy": "greedy_p3_d2_qual10"
+    },
+    {
+      "context": "r017",
+      "policy": "weight_raw",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r017",
+      "policy": "weight_raw",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r017",
+      "policy": "weight_cap1",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r017",
+      "policy": "weight_cap1",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r017",
+      "policy": "weight_cap3",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r017",
+      "policy": "weight_cap3",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r017",
+      "policy": "weight_cap5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r017",
+      "policy": "weight_cap5",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r017",
+      "policy": "slots",
+      "pool": "legacy",
+      "strategy": "legacy_slots4"
+    },
+    {
+      "context": "r017",
+      "policy": "slots",
+      "pool": "expanded",
+      "strategy": "slot_p3_s4"
+    },
+    {
+      "context": "r017",
+      "policy": "mix_q1_c3",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r017",
+      "policy": "mix_q1_c3",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r017",
+      "policy": "mix_q1_c5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r017",
+      "policy": "mix_q1_c5",
+      "pool": "expanded",
+      "strategy": "topup_p3_before"
+    },
+    {
+      "context": "r017",
+      "policy": "mix_q5_c3",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r017",
+      "policy": "mix_q5_c3",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r017",
+      "policy": "mix_q5_c5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r017",
+      "policy": "mix_q5_c5",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r017",
+      "policy": "mix_q10_c3",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r017",
+      "policy": "mix_q10_c3",
+      "pool": "expanded",
+      "strategy": "greedy_p3_d2_mix_q1_c5"
+    },
+    {
+      "context": "r017",
+      "policy": "mix_q10_c5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r017",
+      "policy": "mix_q10_c5",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r017",
+      "policy": "full_s1_2",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r017",
+      "policy": "full_s1_2",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r017",
+      "policy": "full_s1",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r017",
+      "policy": "full_s1",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r017",
+      "policy": "full_s2",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r017",
+      "policy": "full_s2",
+      "pool": "expanded",
+      "strategy": "cross_p3_d1_x13"
+    },
+    {
+      "context": "r018",
+      "policy": "burn",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r018",
+      "policy": "burn",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r018",
+      "policy": "breadth",
+      "pool": "legacy",
+      "strategy": "legacy_dust8"
+    },
+    {
+      "context": "r018",
+      "policy": "breadth",
+      "pool": "expanded",
+      "strategy": "greedy_p6_d4_mix_q1_c3"
+    },
+    {
+      "context": "r018",
+      "policy": "qual5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r018",
+      "policy": "qual5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d4"
+    },
+    {
+      "context": "r018",
+      "policy": "qual10",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r018",
+      "policy": "qual10",
+      "pool": "expanded",
+      "strategy": "greedy_p3_d2_qual10"
+    },
+    {
+      "context": "r018",
+      "policy": "weight_raw",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r018",
+      "policy": "weight_raw",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r018",
+      "policy": "weight_cap1",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r018",
+      "policy": "weight_cap1",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r018",
+      "policy": "weight_cap3",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r018",
+      "policy": "weight_cap3",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r018",
+      "policy": "weight_cap5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r018",
+      "policy": "weight_cap5",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r018",
+      "policy": "slots",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r018",
+      "policy": "slots",
+      "pool": "expanded",
+      "strategy": "greedy_p6_d4_slots"
+    },
+    {
+      "context": "r018",
+      "policy": "mix_q1_c3",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r018",
+      "policy": "mix_q1_c3",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r018",
+      "policy": "mix_q1_c5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r018",
+      "policy": "mix_q1_c5",
+      "pool": "expanded",
+      "strategy": "topup_p3_before"
+    },
+    {
+      "context": "r018",
+      "policy": "mix_q5_c3",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r018",
+      "policy": "mix_q5_c3",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r018",
+      "policy": "mix_q5_c5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r018",
+      "policy": "mix_q5_c5",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r018",
+      "policy": "mix_q10_c3",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r018",
+      "policy": "mix_q10_c3",
+      "pool": "expanded",
+      "strategy": "greedy_p3_d2_mix_q1_c3"
+    },
+    {
+      "context": "r018",
+      "policy": "mix_q10_c5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r018",
+      "policy": "mix_q10_c5",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r018",
+      "policy": "full_s1_2",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r018",
+      "policy": "full_s1_2",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r018",
+      "policy": "full_s1",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r018",
+      "policy": "full_s1",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r018",
+      "policy": "full_s2",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r018",
+      "policy": "full_s2",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r019",
+      "policy": "burn",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r019",
+      "policy": "burn",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r019",
+      "policy": "breadth",
+      "pool": "legacy",
+      "strategy": "legacy_dust8"
+    },
+    {
+      "context": "r019",
+      "policy": "breadth",
+      "pool": "expanded",
+      "strategy": "greedy_p6_d4_mix_q1_c3"
+    },
+    {
+      "context": "r019",
+      "policy": "qual5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r019",
+      "policy": "qual5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d4"
+    },
+    {
+      "context": "r019",
+      "policy": "qual10",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r019",
+      "policy": "qual10",
+      "pool": "expanded",
+      "strategy": "greedy_p3_d2_qual10"
+    },
+    {
+      "context": "r019",
+      "policy": "weight_raw",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r019",
+      "policy": "weight_raw",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r019",
+      "policy": "weight_cap1",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r019",
+      "policy": "weight_cap1",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r019",
+      "policy": "weight_cap3",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r019",
+      "policy": "weight_cap3",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r019",
+      "policy": "weight_cap5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r019",
+      "policy": "weight_cap5",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r019",
+      "policy": "slots",
+      "pool": "legacy",
+      "strategy": "legacy_slots4"
+    },
+    {
+      "context": "r019",
+      "policy": "slots",
+      "pool": "expanded",
+      "strategy": "slot_p3_s4"
+    },
+    {
+      "context": "r019",
+      "policy": "mix_q1_c3",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r019",
+      "policy": "mix_q1_c3",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r019",
+      "policy": "mix_q1_c5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r019",
+      "policy": "mix_q1_c5",
+      "pool": "expanded",
+      "strategy": "topup_p3_before"
+    },
+    {
+      "context": "r019",
+      "policy": "mix_q5_c3",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r019",
+      "policy": "mix_q5_c3",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r019",
+      "policy": "mix_q5_c5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r019",
+      "policy": "mix_q5_c5",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r019",
+      "policy": "mix_q10_c3",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r019",
+      "policy": "mix_q10_c3",
+      "pool": "expanded",
+      "strategy": "greedy_p3_d2_mix_q1_c3"
+    },
+    {
+      "context": "r019",
+      "policy": "mix_q10_c5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r019",
+      "policy": "mix_q10_c5",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r019",
+      "policy": "full_s1_2",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r019",
+      "policy": "full_s1_2",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r019",
+      "policy": "full_s1",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r019",
+      "policy": "full_s1",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r019",
+      "policy": "full_s2",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r019",
+      "policy": "full_s2",
+      "pool": "expanded",
+      "strategy": "cross_p3_d1_x13"
+    },
+    {
+      "context": "r020",
+      "policy": "burn",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r020",
+      "policy": "burn",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r020",
+      "policy": "breadth",
+      "pool": "legacy",
+      "strategy": "legacy_dust8"
+    },
+    {
+      "context": "r020",
+      "policy": "breadth",
+      "pool": "expanded",
+      "strategy": "greedy_p6_d4_mix_q1_c3"
+    },
+    {
+      "context": "r020",
+      "policy": "qual5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r020",
+      "policy": "qual5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d4"
+    },
+    {
+      "context": "r020",
+      "policy": "qual10",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r020",
+      "policy": "qual10",
+      "pool": "expanded",
+      "strategy": "greedy_p3_d2_qual10"
+    },
+    {
+      "context": "r020",
+      "policy": "weight_raw",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r020",
+      "policy": "weight_raw",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r020",
+      "policy": "weight_cap1",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r020",
+      "policy": "weight_cap1",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r020",
+      "policy": "weight_cap3",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r020",
+      "policy": "weight_cap3",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r020",
+      "policy": "weight_cap5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r020",
+      "policy": "weight_cap5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r020",
+      "policy": "slots",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r020",
+      "policy": "slots",
+      "pool": "expanded",
+      "strategy": "greedy_p6_d4_slots"
+    },
+    {
+      "context": "r020",
+      "policy": "mix_q1_c3",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r020",
+      "policy": "mix_q1_c3",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r020",
+      "policy": "mix_q1_c5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r020",
+      "policy": "mix_q1_c5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r020",
+      "policy": "mix_q5_c3",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r020",
+      "policy": "mix_q5_c3",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r020",
+      "policy": "mix_q5_c5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r020",
+      "policy": "mix_q5_c5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r020",
+      "policy": "mix_q10_c3",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r020",
+      "policy": "mix_q10_c3",
+      "pool": "expanded",
+      "strategy": "greedy_p3_d2_mix_q1_c3"
+    },
+    {
+      "context": "r020",
+      "policy": "mix_q10_c5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r020",
+      "policy": "mix_q10_c5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r020",
+      "policy": "full_s1_2",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r020",
+      "policy": "full_s1_2",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r020",
+      "policy": "full_s1",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r020",
+      "policy": "full_s1",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r020",
+      "policy": "full_s2",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r020",
+      "policy": "full_s2",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r021",
+      "policy": "burn",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r021",
+      "policy": "burn",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r021",
+      "policy": "breadth",
+      "pool": "legacy",
+      "strategy": "legacy_dust8"
+    },
+    {
+      "context": "r021",
+      "policy": "breadth",
+      "pool": "expanded",
+      "strategy": "greedy_p6_d4_mix_q1_c3"
+    },
+    {
+      "context": "r021",
+      "policy": "qual5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r021",
+      "policy": "qual5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d4"
+    },
+    {
+      "context": "r021",
+      "policy": "qual10",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r021",
+      "policy": "qual10",
+      "pool": "expanded",
+      "strategy": "greedy_p3_d2_qual10"
+    },
+    {
+      "context": "r021",
+      "policy": "weight_raw",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r021",
+      "policy": "weight_raw",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r021",
+      "policy": "weight_cap1",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r021",
+      "policy": "weight_cap1",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r021",
+      "policy": "weight_cap3",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r021",
+      "policy": "weight_cap3",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r021",
+      "policy": "weight_cap5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r021",
+      "policy": "weight_cap5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r021",
+      "policy": "slots",
+      "pool": "legacy",
+      "strategy": "legacy_slots4"
+    },
+    {
+      "context": "r021",
+      "policy": "slots",
+      "pool": "expanded",
+      "strategy": "slot_p3_s4"
+    },
+    {
+      "context": "r021",
+      "policy": "mix_q1_c3",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r021",
+      "policy": "mix_q1_c3",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r021",
+      "policy": "mix_q1_c5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r021",
+      "policy": "mix_q1_c5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r021",
+      "policy": "mix_q5_c3",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r021",
+      "policy": "mix_q5_c3",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r021",
+      "policy": "mix_q5_c5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r021",
+      "policy": "mix_q5_c5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r021",
+      "policy": "mix_q10_c3",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r021",
+      "policy": "mix_q10_c3",
+      "pool": "expanded",
+      "strategy": "greedy_p3_d2_mix_q1_c3"
+    },
+    {
+      "context": "r021",
+      "policy": "mix_q10_c5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r021",
+      "policy": "mix_q10_c5",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r021",
+      "policy": "full_s1_2",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r021",
+      "policy": "full_s1_2",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r021",
+      "policy": "full_s1",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r021",
+      "policy": "full_s1",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r021",
+      "policy": "full_s2",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r021",
+      "policy": "full_s2",
+      "pool": "expanded",
+      "strategy": "buy_p3_d2"
+    },
+    {
+      "context": "r022",
+      "policy": "burn",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r022",
+      "policy": "burn",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r022",
+      "policy": "breadth",
+      "pool": "legacy",
+      "strategy": "legacy_dust8"
+    },
+    {
+      "context": "r022",
+      "policy": "breadth",
+      "pool": "expanded",
+      "strategy": "greedy_p6_d4_mix_q1_c3"
+    },
+    {
+      "context": "r022",
+      "policy": "qual5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r022",
+      "policy": "qual5",
+      "pool": "expanded",
+      "strategy": "cross_p3_d4_x13"
+    },
+    {
+      "context": "r022",
+      "policy": "qual10",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r022",
+      "policy": "qual10",
+      "pool": "expanded",
+      "strategy": "greedy_p3_d2_qual10"
+    },
+    {
+      "context": "r022",
+      "policy": "weight_raw",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r022",
+      "policy": "weight_raw",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r022",
+      "policy": "weight_cap1",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r022",
+      "policy": "weight_cap1",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r022",
+      "policy": "weight_cap3",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r022",
+      "policy": "weight_cap3",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r022",
+      "policy": "weight_cap5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r022",
+      "policy": "weight_cap5",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r022",
+      "policy": "slots",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r022",
+      "policy": "slots",
+      "pool": "expanded",
+      "strategy": "greedy_p6_d4_slots"
+    },
+    {
+      "context": "r022",
+      "policy": "mix_q1_c3",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r022",
+      "policy": "mix_q1_c3",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r022",
+      "policy": "mix_q1_c5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r022",
+      "policy": "mix_q1_c5",
+      "pool": "expanded",
+      "strategy": "topup_p3_before"
+    },
+    {
+      "context": "r022",
+      "policy": "mix_q5_c3",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r022",
+      "policy": "mix_q5_c3",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r022",
+      "policy": "mix_q5_c5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r022",
+      "policy": "mix_q5_c5",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r022",
+      "policy": "mix_q10_c3",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r022",
+      "policy": "mix_q10_c3",
+      "pool": "expanded",
+      "strategy": "greedy_p3_d2_mix_q1_c3"
+    },
+    {
+      "context": "r022",
+      "policy": "mix_q10_c5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r022",
+      "policy": "mix_q10_c5",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r022",
+      "policy": "full_s1_2",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r022",
+      "policy": "full_s1_2",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r022",
+      "policy": "full_s1",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r022",
+      "policy": "full_s1",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r022",
+      "policy": "full_s2",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r022",
+      "policy": "full_s2",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r023",
+      "policy": "burn",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r023",
+      "policy": "burn",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r023",
+      "policy": "breadth",
+      "pool": "legacy",
+      "strategy": "legacy_dust8"
+    },
+    {
+      "context": "r023",
+      "policy": "breadth",
+      "pool": "expanded",
+      "strategy": "greedy_p6_d4_mix_q1_c3"
+    },
+    {
+      "context": "r023",
+      "policy": "qual5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r023",
+      "policy": "qual5",
+      "pool": "expanded",
+      "strategy": "cross_p3_d4_x13"
+    },
+    {
+      "context": "r023",
+      "policy": "qual10",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r023",
+      "policy": "qual10",
+      "pool": "expanded",
+      "strategy": "greedy_p3_d2_qual10"
+    },
+    {
+      "context": "r023",
+      "policy": "weight_raw",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r023",
+      "policy": "weight_raw",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r023",
+      "policy": "weight_cap1",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r023",
+      "policy": "weight_cap1",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r023",
+      "policy": "weight_cap3",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r023",
+      "policy": "weight_cap3",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r023",
+      "policy": "weight_cap5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r023",
+      "policy": "weight_cap5",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r023",
+      "policy": "slots",
+      "pool": "legacy",
+      "strategy": "legacy_slots4"
+    },
+    {
+      "context": "r023",
+      "policy": "slots",
+      "pool": "expanded",
+      "strategy": "slot_p3_s4"
+    },
+    {
+      "context": "r023",
+      "policy": "mix_q1_c3",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r023",
+      "policy": "mix_q1_c3",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r023",
+      "policy": "mix_q1_c5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r023",
+      "policy": "mix_q1_c5",
+      "pool": "expanded",
+      "strategy": "topup_p3_before"
+    },
+    {
+      "context": "r023",
+      "policy": "mix_q5_c3",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r023",
+      "policy": "mix_q5_c3",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r023",
+      "policy": "mix_q5_c5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r023",
+      "policy": "mix_q5_c5",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r023",
+      "policy": "mix_q10_c3",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r023",
+      "policy": "mix_q10_c3",
+      "pool": "expanded",
+      "strategy": "greedy_p3_d2_mix_q1_c3"
+    },
+    {
+      "context": "r023",
+      "policy": "mix_q10_c5",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r023",
+      "policy": "mix_q10_c5",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r023",
+      "policy": "full_s1_2",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r023",
+      "policy": "full_s1_2",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r023",
+      "policy": "full_s1",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r023",
+      "policy": "full_s1",
+      "pool": "expanded",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r023",
+      "policy": "full_s2",
+      "pool": "legacy",
+      "strategy": "legacy_multi3"
+    },
+    {
+      "context": "r023",
+      "policy": "full_s2",
+      "pool": "expanded",
+      "strategy": "cross_p3_d1_x13"
+    }
+  ],
+  "launch_sha256": "e73a67730283cf249d7763f45e70759d4e351a9a9831857c817635aa86caa9e0",
+  "status": "sealed before either holdout cohort"
+}

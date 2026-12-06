@@ -1,0 +1,17 @@
+{
+  "version": "support-slots-0.4.1",
+  "reference": "configs/reference_v0_4.json",
+  "budgets": [80, 160],
+  "wealth_families": ["equal", "heavy_tailed"],
+  "markets": ["fresh_only", "cheap_unused", "cheap_used"],
+  "slot_modes": ["unit", "chosen"],
+  "calibration_seeds": [21001, 21002],
+  "evaluation_seeds": [22001,22002,22003,22004,22005,22006,22007,22008,22009,22010,22011,22012,22013,22014,22015,22016,22017,22018,22019,22020,22021,22022,22023,22024,22025,22026,22027,22028,22029,22030],
+  "reserved_confirmation_seeds": [23001,23002,23003,23004,23005,23006,23007,23008,23009,23010,23011,23012,23013,23014,23015,23016,23017,23018,23019,23020,23021,23022,23023,23024,23025,23026,23027,23028,23029,23030],
+  "top_k": 3,
+  "qualifying_burn": 5,
+  "reputation_cap": 5,
+  "score_anchors": {"support_burn": 20, "qualifying_unique_dids": 3, "capped_weighted_support": 20, "creation_slots": 2},
+  "bootstrap_repetitions": 2000,
+  "bootstrap_seed": 99241
+}

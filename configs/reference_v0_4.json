@@ -1,0 +1,36 @@
+{
+  "label": "v0.4 verification fixture; revocable hosting and variable cumulative slots; not calibrated",
+  "parameters": {
+    "protocol_version": "0.4",
+    "rp_per_coin": 1,
+    "burn_fraction": "2/5",
+    "min_did_rp": 10,
+    "min_post_rp": 2,
+    "min_support": 3,
+    "transaction_fee": 1,
+    "fee_account": "validator",
+    "post_capacity_per_rp": "1/10",
+    "refresh_window": 5,
+    "refresh_policy": "fixed",
+    "refresh_min_rp": 2,
+    "refresh_fraction": "1/10",
+    "third_party_refresh": true,
+    "decay_kind": "linear",
+    "decay_per_block": 2,
+    "decay_fraction": "1/10",
+    "max_lock_duration": 100,
+    "allow_platform_locks": false
+  },
+  "balances": {
+    "alice": 1000,
+    "bob": 1000,
+    "host_a_operator": 100,
+    "host_b_operator": 100,
+    "validator": 0
+  },
+  "message_policy": {
+    "window": 5,
+    "capacity_per_rp": "1/10",
+    "receiver_threshold": 0
+  }
+}

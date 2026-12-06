@@ -1,0 +1,172 @@
+{
+  "chapter_title": "Burn-Backed Standing for Decentralized Social Media: Permanent Creation Charges and Revocable Hosting",
+  "scope": [
+    "ranking",
+    "lifecycle",
+    "hosting"
+  ],
+  "reproduction_scope": "Analysis and descriptive statistics from saved observations",
+  "raw_record_counts": {
+    "hosting/confirmation": 2880,
+    "hosting/evaluation": 1920,
+    "lifecycle/confirmation": 1080,
+    "lifecycle/evaluation": 720,
+    "ranking/calibration": 8448,
+    "ranking/confirmation": 6960,
+    "ranking/evaluation": 4640
+  },
+  "files": {
+    "analyze.py": {
+      "bytes": 20397,
+      "sha256": "a487ebe8182043a9a97409a2ffe92a9e2c4d7c130ac2c0194f026b879a3947ee"
+    },
+    "configs/reference_v0_4.json": {
+      "bytes": 937,
+      "sha256": "4c7dd0c6af2f4adfe68aaf8f5b2b122f31830d7acd5316cfc1dae72c323a10de"
+    },
+    "configs/study.json": {
+      "bytes": 2124,
+      "sha256": "e76fad203ae8238355392aa588d1e2d8c27bf6c5a445ffc3e945341991ef6c3c"
+    },
+    "data/hosting/confirmation.jsonl": {
+      "bytes": 38989709,
+      "sha256": "bbc094cb475419ef0ca9b4a8ba22027f15b926164a59546febd029aa43da0513"
+    },
+    "data/hosting/evaluation.jsonl": {
+      "bytes": 25990372,
+      "sha256": "90ec3eadd5c90b7674e08317c6080d5b2faabcff54fc40639367804762fc1209"
+    },
+    "data/lifecycle/confirmation.jsonl": {
+      "bytes": 4019658,
+      "sha256": "87b93eccb5ba6bf72683d0f4a7c7a5a7155c669f219f20a28f384018d11173d5"
+    },
+    "data/lifecycle/evaluation.jsonl": {
+      "bytes": 2679675,
+      "sha256": "d62e1e677985fb2344ccfa1991351f76debcd79ab4330be63ed46505d4dead59"
+    },
+    "data/ranking/calibration.jsonl": {
+      "bytes": 33791065,
+      "sha256": "8ac8a50c855954d2178f28c202c44169b009cdd133476a1ff1d8cb30ffd58e56"
+    },
+    "data/ranking/confirmation.jsonl": {
+      "bytes": 29114200,
+      "sha256": "4d498db062963ae2a70ccf85d3376a5593968a9b3345c8dfa50ba9efeb7a46a8"
+    },
+    "data/ranking/evaluation.jsonl": {
+      "bytes": 19816648,
+      "sha256": "3665e442b03a9a07bd8a0a1cf116def75211783ec51d5d4436e9c8484320453e"
+    },
+    "data/ranking/selection.seal.json": {
+      "bytes": 86,
+      "sha256": "38e3d84eb6f77df6451b2dd355641f4cf4cd2042cbbe6493553dafccff8ab5c4"
+    },
+    "data/ranking/selection.sealed.json": {
+      "bytes": 113881,
+      "sha256": "73173a1af83bdf73c5f75cebc2469ec259130dcb73325145645c57841442cb3e"
+    },
+    "data/support_slots_v0_4.json": {
+      "bytes": 955,
+      "sha256": "1cd9b99b3fdbf3c6775ce106bc80e85264fd1438c7771a7204f5cf4e0f1f1ac1"
+    },
+    "descriptive_checks.py": {
+      "bytes": 8229,
+      "sha256": "41c3c10b52a0b6519ebe51d1dfaf4e3432aaeab6e74bf0e87d6581cde570c19c"
+    },
+    "figures/Figure4.svg": {
+      "bytes": 120426,
+      "sha256": "fdfbffbeabdcbe00ae2e8f7e32e063f6f2b6637754ff4587c0296bc224b030c8"
+    },
+    "figures/Figure5.svg": {
+      "bytes": 94799,
+      "sha256": "fa18ea466bd4fd39156d692d74756e8a789714f2daf263136ae95b0e3e717cd8"
+    },
+    "figures/Figure6.svg": {
+      "bytes": 103693,
+      "sha256": "26c140f690cd587458a737dac0302f63a747f281aa8c7afed9eba18e4c70e1ed"
+    },
+    "METHODS.md": {
+      "bytes": 4303,
+      "sha256": "e97b288f2082720d280bf9ff18e56746087cd6b6e352c39d48d5d8f65bc5815a"
+    },
+    "provenance/analysis_provenance.json": {
+      "bytes": 1335,
+      "sha256": "457cabfe79b1d5f2bf19e20b316df6fa913ab3aa1fcdb5484d164c46514edad7"
+    },
+    "provenance/launch_provenance.json": {
+      "bytes": 67362,
+      "sha256": "2b3b3ab4eeced938929225691c0c056e507bbb1ae81ffbf8cee044b5ff7febe5"
+    },
+    "README.md": {
+      "bytes": 3880,
+      "sha256": "193b31e58b8cfe07ac80fc40549bac6dd39dc7c2c27c1b2d534a590e3c7ec6d0"
+    },
+    "requirements.txt": {
+      "bytes": 35,
+      "sha256": "90d7a44bfb21e1a49792978cde89d5ab78e2397b3f5832e49cef08a1cc5d5cbe"
+    },
+    "results/analysis.json": {
+      "bytes": 4090290,
+      "sha256": "6c93e3b9578d8ae319d39ff080dd48076615d05af7f056230b91d1368fca413e"
+    },
+    "results/descriptive_checks.json": {
+      "bytes": 16729,
+      "sha256": "a97cc28f26d93550da81619cce7115a69699b96546f53725c74faf57eb244793"
+    },
+    "RESULTS_MAP.md": {
+      "bytes": 4903,
+      "sha256": "cc06ff896b9548dcb93b437ee2bc08c6e01ecfe35a42fddbbf913251fd45c956"
+    },
+    "social_protocol/__init__.py": {
+      "bytes": 259,
+      "sha256": "f4f76c6d0042b5e69c5695813fa8abf8d190827d0850cb55649ee6023f30e32f"
+    },
+    "social_protocol/followup_hosting.py": {
+      "bytes": 10740,
+      "sha256": "01bb80a936eabe537e942286848a59404b82b47c3461e54972a0d2893ac6c56d"
+    },
+    "social_protocol/followup_ranking.py": {
+      "bytes": 10825,
+      "sha256": "f9c8b002067d9bd8748fc53fd996421de499fe7e6e7a41157697860855c93279"
+    },
+    "social_protocol/followup_resources.py": {
+      "bytes": 4519,
+      "sha256": "0a5d5f1ef033052183587c8903ad8718da97105bc4a060178fc1d1ad4154489e"
+    },
+    "social_protocol/hosting.py": {
+      "bytes": 1440,
+      "sha256": "b7179b651aaa3017a7110870afd5cbf98dcb549762ae7d724f50bcfaebfe8956"
+    },
+    "social_protocol/market.py": {
+      "bytes": 2097,
+      "sha256": "960d7f33b695e12c3c604db457ecde03b68aeacf57adc371192f732f29d78319"
+    },
+    "social_protocol/model.py": {
+      "bytes": 23997,
+      "sha256": "e267a4b64ef8b475c3b30097f34b6ba7c98979f1cae7699949afe7f81a88f37b"
+    },
+    "social_protocol/model_v0_4.py": {
+      "bytes": 8760,
+      "sha256": "e7fc2822ffeb11cb91e417759058423e4d6cc8b02fcb3f4827c3a863fe4fd53f"
+    },
+    "social_protocol/pilot.py": {
+      "bytes": 521,
+      "sha256": "31cc0617d19d2a3f18298736a1c0f0c996083a376e23e49ec1a15aea3fcf381f"
+    },
+    "social_protocol/support_signals.py": {
+      "bytes": 1765,
+      "sha256": "01ad27f432f77c47d54fb642f71417b654b27cebe39fc737cffd7fa1025664c3"
+    },
+    "social_protocol/support_slots.py": {
+      "bytes": 11486,
+      "sha256": "f70c6b4caedb985f1df0e4d4d9d799c329f2ccf665f60a00c3ba5183833ba71e"
+    },
+    "social_protocol/workloads.py": {
+      "bytes": 4777,
+      "sha256": "90da709150e04b016e302bc4ce9b5560c9461068f475c095ec0076b3c20405d5"
+    },
+    "verify.py": {
+      "bytes": 2693,
+      "sha256": "9c5e7270a4af6533b6a2664c109dacfc68a94df731ff860de3a6ce321d603d87"
+    }
+  }
+}

@@ -1,0 +1,3178 @@
+{
+  "hosting_contexts": [
+    {
+      "backup": false,
+      "cost_multiplier": 1,
+      "failure": "none",
+      "id": "h000",
+      "multiplier": "0",
+      "planning": 12,
+      "probability": "1/10",
+      "response": 1,
+      "share": "1/4"
+    },
+    {
+      "backup": false,
+      "cost_multiplier": 1,
+      "failure": "loss",
+      "id": "h001",
+      "multiplier": "0",
+      "planning": 12,
+      "probability": "1/10",
+      "response": 1,
+      "share": "1/4"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 1,
+      "failure": "none",
+      "id": "h002",
+      "multiplier": "0",
+      "planning": 12,
+      "probability": "1/10",
+      "response": 1,
+      "share": "1/4"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 1,
+      "failure": "loss",
+      "id": "h003",
+      "multiplier": "0",
+      "planning": 12,
+      "probability": "1/10",
+      "response": 1,
+      "share": "1/4"
+    },
+    {
+      "backup": false,
+      "cost_multiplier": 1,
+      "failure": "none",
+      "id": "h004",
+      "multiplier": "1",
+      "planning": 12,
+      "probability": "1/10",
+      "response": 1,
+      "share": "1/4"
+    },
+    {
+      "backup": false,
+      "cost_multiplier": 1,
+      "failure": "loss",
+      "id": "h005",
+      "multiplier": "1",
+      "planning": 12,
+      "probability": "1/10",
+      "response": 1,
+      "share": "1/4"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 1,
+      "failure": "none",
+      "id": "h006",
+      "multiplier": "1",
+      "planning": 12,
+      "probability": "1/10",
+      "response": 1,
+      "share": "1/4"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 1,
+      "failure": "loss",
+      "id": "h007",
+      "multiplier": "1",
+      "planning": 12,
+      "probability": "1/10",
+      "response": 1,
+      "share": "1/4"
+    },
+    {
+      "backup": false,
+      "cost_multiplier": 1,
+      "failure": "none",
+      "id": "h008",
+      "multiplier": "0",
+      "planning": 12,
+      "probability": "3/10",
+      "response": 1,
+      "share": "1/4"
+    },
+    {
+      "backup": false,
+      "cost_multiplier": 1,
+      "failure": "loss",
+      "id": "h009",
+      "multiplier": "0",
+      "planning": 12,
+      "probability": "3/10",
+      "response": 1,
+      "share": "1/4"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 1,
+      "failure": "none",
+      "id": "h010",
+      "multiplier": "0",
+      "planning": 12,
+      "probability": "3/10",
+      "response": 1,
+      "share": "1/4"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 1,
+      "failure": "loss",
+      "id": "h011",
+      "multiplier": "0",
+      "planning": 12,
+      "probability": "3/10",
+      "response": 1,
+      "share": "1/4"
+    },
+    {
+      "backup": false,
+      "cost_multiplier": 1,
+      "failure": "none",
+      "id": "h012",
+      "multiplier": "1",
+      "planning": 12,
+      "probability": "3/10",
+      "response": 1,
+      "share": "1/4"
+    },
+    {
+      "backup": false,
+      "cost_multiplier": 1,
+      "failure": "loss",
+      "id": "h013",
+      "multiplier": "1",
+      "planning": 12,
+      "probability": "3/10",
+      "response": 1,
+      "share": "1/4"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 1,
+      "failure": "none",
+      "id": "h014",
+      "multiplier": "1",
+      "planning": 12,
+      "probability": "3/10",
+      "response": 1,
+      "share": "1/4"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 1,
+      "failure": "loss",
+      "id": "h015",
+      "multiplier": "1",
+      "planning": 12,
+      "probability": "3/10",
+      "response": 1,
+      "share": "1/4"
+    },
+    {
+      "backup": false,
+      "cost_multiplier": 1,
+      "failure": "none",
+      "id": "h016",
+      "multiplier": "0",
+      "planning": 12,
+      "probability": "7/10",
+      "response": 1,
+      "share": "1/4"
+    },
+    {
+      "backup": false,
+      "cost_multiplier": 1,
+      "failure": "loss",
+      "id": "h017",
+      "multiplier": "0",
+      "planning": 12,
+      "probability": "7/10",
+      "response": 1,
+      "share": "1/4"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 1,
+      "failure": "none",
+      "id": "h018",
+      "multiplier": "0",
+      "planning": 12,
+      "probability": "7/10",
+      "response": 1,
+      "share": "1/4"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 1,
+      "failure": "loss",
+      "id": "h019",
+      "multiplier": "0",
+      "planning": 12,
+      "probability": "7/10",
+      "response": 1,
+      "share": "1/4"
+    },
+    {
+      "backup": false,
+      "cost_multiplier": 1,
+      "failure": "none",
+      "id": "h020",
+      "multiplier": "1",
+      "planning": 12,
+      "probability": "7/10",
+      "response": 1,
+      "share": "1/4"
+    },
+    {
+      "backup": false,
+      "cost_multiplier": 1,
+      "failure": "loss",
+      "id": "h021",
+      "multiplier": "1",
+      "planning": 12,
+      "probability": "7/10",
+      "response": 1,
+      "share": "1/4"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 1,
+      "failure": "none",
+      "id": "h022",
+      "multiplier": "1",
+      "planning": 12,
+      "probability": "7/10",
+      "response": 1,
+      "share": "1/4"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 1,
+      "failure": "loss",
+      "id": "h023",
+      "multiplier": "1",
+      "planning": 12,
+      "probability": "7/10",
+      "response": 1,
+      "share": "1/4"
+    },
+    {
+      "backup": false,
+      "cost_multiplier": 1,
+      "failure": "none",
+      "id": "h024",
+      "multiplier": "0",
+      "planning": 12,
+      "probability": "1/10",
+      "response": 3,
+      "share": "1/4"
+    },
+    {
+      "backup": false,
+      "cost_multiplier": 1,
+      "failure": "loss",
+      "id": "h025",
+      "multiplier": "0",
+      "planning": 12,
+      "probability": "1/10",
+      "response": 3,
+      "share": "1/4"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 1,
+      "failure": "none",
+      "id": "h026",
+      "multiplier": "0",
+      "planning": 12,
+      "probability": "1/10",
+      "response": 3,
+      "share": "1/4"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 1,
+      "failure": "loss",
+      "id": "h027",
+      "multiplier": "0",
+      "planning": 12,
+      "probability": "1/10",
+      "response": 3,
+      "share": "1/4"
+    },
+    {
+      "backup": false,
+      "cost_multiplier": 1,
+      "failure": "none",
+      "id": "h028",
+      "multiplier": "1",
+      "planning": 12,
+      "probability": "1/10",
+      "response": 3,
+      "share": "1/4"
+    },
+    {
+      "backup": false,
+      "cost_multiplier": 1,
+      "failure": "loss",
+      "id": "h029",
+      "multiplier": "1",
+      "planning": 12,
+      "probability": "1/10",
+      "response": 3,
+      "share": "1/4"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 1,
+      "failure": "none",
+      "id": "h030",
+      "multiplier": "1",
+      "planning": 12,
+      "probability": "1/10",
+      "response": 3,
+      "share": "1/4"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 1,
+      "failure": "loss",
+      "id": "h031",
+      "multiplier": "1",
+      "planning": 12,
+      "probability": "1/10",
+      "response": 3,
+      "share": "1/4"
+    },
+    {
+      "backup": false,
+      "cost_multiplier": 1,
+      "failure": "none",
+      "id": "h032",
+      "multiplier": "0",
+      "planning": 12,
+      "probability": "3/10",
+      "response": 3,
+      "share": "1/4"
+    },
+    {
+      "backup": false,
+      "cost_multiplier": 1,
+      "failure": "loss",
+      "id": "h033",
+      "multiplier": "0",
+      "planning": 12,
+      "probability": "3/10",
+      "response": 3,
+      "share": "1/4"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 1,
+      "failure": "none",
+      "id": "h034",
+      "multiplier": "0",
+      "planning": 12,
+      "probability": "3/10",
+      "response": 3,
+      "share": "1/4"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 1,
+      "failure": "loss",
+      "id": "h035",
+      "multiplier": "0",
+      "planning": 12,
+      "probability": "3/10",
+      "response": 3,
+      "share": "1/4"
+    },
+    {
+      "backup": false,
+      "cost_multiplier": 1,
+      "failure": "none",
+      "id": "h036",
+      "multiplier": "1",
+      "planning": 12,
+      "probability": "3/10",
+      "response": 3,
+      "share": "1/4"
+    },
+    {
+      "backup": false,
+      "cost_multiplier": 1,
+      "failure": "loss",
+      "id": "h037",
+      "multiplier": "1",
+      "planning": 12,
+      "probability": "3/10",
+      "response": 3,
+      "share": "1/4"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 1,
+      "failure": "none",
+      "id": "h038",
+      "multiplier": "1",
+      "planning": 12,
+      "probability": "3/10",
+      "response": 3,
+      "share": "1/4"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 1,
+      "failure": "loss",
+      "id": "h039",
+      "multiplier": "1",
+      "planning": 12,
+      "probability": "3/10",
+      "response": 3,
+      "share": "1/4"
+    },
+    {
+      "backup": false,
+      "cost_multiplier": 1,
+      "failure": "none",
+      "id": "h040",
+      "multiplier": "0",
+      "planning": 12,
+      "probability": "7/10",
+      "response": 3,
+      "share": "1/4"
+    },
+    {
+      "backup": false,
+      "cost_multiplier": 1,
+      "failure": "loss",
+      "id": "h041",
+      "multiplier": "0",
+      "planning": 12,
+      "probability": "7/10",
+      "response": 3,
+      "share": "1/4"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 1,
+      "failure": "none",
+      "id": "h042",
+      "multiplier": "0",
+      "planning": 12,
+      "probability": "7/10",
+      "response": 3,
+      "share": "1/4"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 1,
+      "failure": "loss",
+      "id": "h043",
+      "multiplier": "0",
+      "planning": 12,
+      "probability": "7/10",
+      "response": 3,
+      "share": "1/4"
+    },
+    {
+      "backup": false,
+      "cost_multiplier": 1,
+      "failure": "none",
+      "id": "h044",
+      "multiplier": "1",
+      "planning": 12,
+      "probability": "7/10",
+      "response": 3,
+      "share": "1/4"
+    },
+    {
+      "backup": false,
+      "cost_multiplier": 1,
+      "failure": "loss",
+      "id": "h045",
+      "multiplier": "1",
+      "planning": 12,
+      "probability": "7/10",
+      "response": 3,
+      "share": "1/4"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 1,
+      "failure": "none",
+      "id": "h046",
+      "multiplier": "1",
+      "planning": 12,
+      "probability": "7/10",
+      "response": 3,
+      "share": "1/4"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 1,
+      "failure": "loss",
+      "id": "h047",
+      "multiplier": "1",
+      "planning": 12,
+      "probability": "7/10",
+      "response": 3,
+      "share": "1/4"
+    },
+    {
+      "backup": false,
+      "cost_multiplier": 1,
+      "failure": "none",
+      "id": "h048",
+      "multiplier": "0",
+      "planning": 12,
+      "probability": "1/10",
+      "response": 0,
+      "share": "1/4"
+    },
+    {
+      "backup": false,
+      "cost_multiplier": 1,
+      "failure": "loss",
+      "id": "h049",
+      "multiplier": "0",
+      "planning": 12,
+      "probability": "1/10",
+      "response": 0,
+      "share": "1/4"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 1,
+      "failure": "none",
+      "id": "h050",
+      "multiplier": "0",
+      "planning": 12,
+      "probability": "1/10",
+      "response": 0,
+      "share": "1/4"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 1,
+      "failure": "loss",
+      "id": "h051",
+      "multiplier": "0",
+      "planning": 12,
+      "probability": "1/10",
+      "response": 0,
+      "share": "1/4"
+    },
+    {
+      "backup": false,
+      "cost_multiplier": 1,
+      "failure": "none",
+      "id": "h052",
+      "multiplier": "1",
+      "planning": 12,
+      "probability": "1/10",
+      "response": 0,
+      "share": "1/4"
+    },
+    {
+      "backup": false,
+      "cost_multiplier": 1,
+      "failure": "loss",
+      "id": "h053",
+      "multiplier": "1",
+      "planning": 12,
+      "probability": "1/10",
+      "response": 0,
+      "share": "1/4"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 1,
+      "failure": "none",
+      "id": "h054",
+      "multiplier": "1",
+      "planning": 12,
+      "probability": "1/10",
+      "response": 0,
+      "share": "1/4"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 1,
+      "failure": "loss",
+      "id": "h055",
+      "multiplier": "1",
+      "planning": 12,
+      "probability": "1/10",
+      "response": 0,
+      "share": "1/4"
+    },
+    {
+      "backup": false,
+      "cost_multiplier": 1,
+      "failure": "none",
+      "id": "h056",
+      "multiplier": "0",
+      "planning": 12,
+      "probability": "3/10",
+      "response": 0,
+      "share": "1/4"
+    },
+    {
+      "backup": false,
+      "cost_multiplier": 1,
+      "failure": "loss",
+      "id": "h057",
+      "multiplier": "0",
+      "planning": 12,
+      "probability": "3/10",
+      "response": 0,
+      "share": "1/4"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 1,
+      "failure": "none",
+      "id": "h058",
+      "multiplier": "0",
+      "planning": 12,
+      "probability": "3/10",
+      "response": 0,
+      "share": "1/4"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 1,
+      "failure": "loss",
+      "id": "h059",
+      "multiplier": "0",
+      "planning": 12,
+      "probability": "3/10",
+      "response": 0,
+      "share": "1/4"
+    },
+    {
+      "backup": false,
+      "cost_multiplier": 1,
+      "failure": "none",
+      "id": "h060",
+      "multiplier": "1",
+      "planning": 12,
+      "probability": "3/10",
+      "response": 0,
+      "share": "1/4"
+    },
+    {
+      "backup": false,
+      "cost_multiplier": 1,
+      "failure": "loss",
+      "id": "h061",
+      "multiplier": "1",
+      "planning": 12,
+      "probability": "3/10",
+      "response": 0,
+      "share": "1/4"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 1,
+      "failure": "none",
+      "id": "h062",
+      "multiplier": "1",
+      "planning": 12,
+      "probability": "3/10",
+      "response": 0,
+      "share": "1/4"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 1,
+      "failure": "loss",
+      "id": "h063",
+      "multiplier": "1",
+      "planning": 12,
+      "probability": "3/10",
+      "response": 0,
+      "share": "1/4"
+    },
+    {
+      "backup": false,
+      "cost_multiplier": 1,
+      "failure": "none",
+      "id": "h064",
+      "multiplier": "0",
+      "planning": 12,
+      "probability": "7/10",
+      "response": 0,
+      "share": "1/4"
+    },
+    {
+      "backup": false,
+      "cost_multiplier": 1,
+      "failure": "loss",
+      "id": "h065",
+      "multiplier": "0",
+      "planning": 12,
+      "probability": "7/10",
+      "response": 0,
+      "share": "1/4"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 1,
+      "failure": "none",
+      "id": "h066",
+      "multiplier": "0",
+      "planning": 12,
+      "probability": "7/10",
+      "response": 0,
+      "share": "1/4"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 1,
+      "failure": "loss",
+      "id": "h067",
+      "multiplier": "0",
+      "planning": 12,
+      "probability": "7/10",
+      "response": 0,
+      "share": "1/4"
+    },
+    {
+      "backup": false,
+      "cost_multiplier": 1,
+      "failure": "none",
+      "id": "h068",
+      "multiplier": "1",
+      "planning": 12,
+      "probability": "7/10",
+      "response": 0,
+      "share": "1/4"
+    },
+    {
+      "backup": false,
+      "cost_multiplier": 1,
+      "failure": "loss",
+      "id": "h069",
+      "multiplier": "1",
+      "planning": 12,
+      "probability": "7/10",
+      "response": 0,
+      "share": "1/4"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 1,
+      "failure": "none",
+      "id": "h070",
+      "multiplier": "1",
+      "planning": 12,
+      "probability": "7/10",
+      "response": 0,
+      "share": "1/4"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 1,
+      "failure": "loss",
+      "id": "h071",
+      "multiplier": "1",
+      "planning": 12,
+      "probability": "7/10",
+      "response": 0,
+      "share": "1/4"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 1,
+      "failure": "none",
+      "id": "h072",
+      "multiplier": "0",
+      "planning": 12,
+      "probability": "3/10",
+      "response": 1,
+      "share": "1/2"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 2,
+      "failure": "none",
+      "id": "h073",
+      "multiplier": "0",
+      "planning": 12,
+      "probability": "3/10",
+      "response": 1,
+      "share": "1/4"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 1,
+      "failure": "none",
+      "id": "h074",
+      "multiplier": "0",
+      "planning": 4,
+      "probability": "3/10",
+      "response": 1,
+      "share": "1/4"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 1,
+      "failure": "none",
+      "id": "h075",
+      "multiplier": "1",
+      "planning": 12,
+      "probability": "3/10",
+      "response": 1,
+      "share": "1/2"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 2,
+      "failure": "none",
+      "id": "h076",
+      "multiplier": "1",
+      "planning": 12,
+      "probability": "3/10",
+      "response": 1,
+      "share": "1/4"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 1,
+      "failure": "none",
+      "id": "h077",
+      "multiplier": "1",
+      "planning": 4,
+      "probability": "3/10",
+      "response": 1,
+      "share": "1/4"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 1,
+      "failure": "none",
+      "id": "h078",
+      "multiplier": "0",
+      "planning": 12,
+      "probability": "7/10",
+      "response": 1,
+      "share": "1/2"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 2,
+      "failure": "none",
+      "id": "h079",
+      "multiplier": "0",
+      "planning": 12,
+      "probability": "7/10",
+      "response": 1,
+      "share": "1/4"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 1,
+      "failure": "none",
+      "id": "h080",
+      "multiplier": "0",
+      "planning": 4,
+      "probability": "7/10",
+      "response": 1,
+      "share": "1/4"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 1,
+      "failure": "none",
+      "id": "h081",
+      "multiplier": "1",
+      "planning": 12,
+      "probability": "7/10",
+      "response": 1,
+      "share": "1/2"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 2,
+      "failure": "none",
+      "id": "h082",
+      "multiplier": "1",
+      "planning": 12,
+      "probability": "7/10",
+      "response": 1,
+      "share": "1/4"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 1,
+      "failure": "none",
+      "id": "h083",
+      "multiplier": "1",
+      "planning": 4,
+      "probability": "7/10",
+      "response": 1,
+      "share": "1/4"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 1,
+      "failure": "none",
+      "id": "h084",
+      "multiplier": "0",
+      "planning": 12,
+      "probability": "3/10",
+      "response": 0,
+      "share": "1/2"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 2,
+      "failure": "none",
+      "id": "h085",
+      "multiplier": "0",
+      "planning": 12,
+      "probability": "3/10",
+      "response": 0,
+      "share": "1/4"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 1,
+      "failure": "none",
+      "id": "h086",
+      "multiplier": "0",
+      "planning": 4,
+      "probability": "3/10",
+      "response": 0,
+      "share": "1/4"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 1,
+      "failure": "none",
+      "id": "h087",
+      "multiplier": "1",
+      "planning": 12,
+      "probability": "3/10",
+      "response": 0,
+      "share": "1/2"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 2,
+      "failure": "none",
+      "id": "h088",
+      "multiplier": "1",
+      "planning": 12,
+      "probability": "3/10",
+      "response": 0,
+      "share": "1/4"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 1,
+      "failure": "none",
+      "id": "h089",
+      "multiplier": "1",
+      "planning": 4,
+      "probability": "3/10",
+      "response": 0,
+      "share": "1/4"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 1,
+      "failure": "none",
+      "id": "h090",
+      "multiplier": "0",
+      "planning": 12,
+      "probability": "7/10",
+      "response": 0,
+      "share": "1/2"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 2,
+      "failure": "none",
+      "id": "h091",
+      "multiplier": "0",
+      "planning": 12,
+      "probability": "7/10",
+      "response": 0,
+      "share": "1/4"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 1,
+      "failure": "none",
+      "id": "h092",
+      "multiplier": "0",
+      "planning": 4,
+      "probability": "7/10",
+      "response": 0,
+      "share": "1/4"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 1,
+      "failure": "none",
+      "id": "h093",
+      "multiplier": "1",
+      "planning": 12,
+      "probability": "7/10",
+      "response": 0,
+      "share": "1/2"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 2,
+      "failure": "none",
+      "id": "h094",
+      "multiplier": "1",
+      "planning": 12,
+      "probability": "7/10",
+      "response": 0,
+      "share": "1/4"
+    },
+    {
+      "backup": true,
+      "cost_multiplier": 1,
+      "failure": "none",
+      "id": "h095",
+      "multiplier": "1",
+      "planning": 4,
+      "probability": "7/10",
+      "response": 0,
+      "share": "1/4"
+    }
+  ],
+  "lifecycle_contexts": [
+    {
+      "budget": 80,
+      "id": "l000",
+      "operation": "post_transfer",
+      "reset_comparator": false,
+      "slots": 1
+    },
+    {
+      "budget": 80,
+      "id": "l001",
+      "operation": "post_transfer",
+      "reset_comparator": true,
+      "slots": 1
+    },
+    {
+      "budget": 80,
+      "id": "l002",
+      "operation": "tombstone",
+      "reset_comparator": false,
+      "slots": 1
+    },
+    {
+      "budget": 80,
+      "id": "l003",
+      "operation": "tombstone",
+      "reset_comparator": true,
+      "slots": 1
+    },
+    {
+      "budget": 80,
+      "id": "l004",
+      "operation": "did_transfer",
+      "reset_comparator": false,
+      "slots": 1
+    },
+    {
+      "budget": 80,
+      "id": "l005",
+      "operation": "did_transfer",
+      "reset_comparator": true,
+      "slots": 1
+    },
+    {
+      "budget": 80,
+      "id": "l006",
+      "operation": "post_transfer",
+      "reset_comparator": false,
+      "slots": 2
+    },
+    {
+      "budget": 80,
+      "id": "l007",
+      "operation": "post_transfer",
+      "reset_comparator": true,
+      "slots": 2
+    },
+    {
+      "budget": 80,
+      "id": "l008",
+      "operation": "tombstone",
+      "reset_comparator": false,
+      "slots": 2
+    },
+    {
+      "budget": 80,
+      "id": "l009",
+      "operation": "tombstone",
+      "reset_comparator": true,
+      "slots": 2
+    },
+    {
+      "budget": 80,
+      "id": "l010",
+      "operation": "did_transfer",
+      "reset_comparator": false,
+      "slots": 2
+    },
+    {
+      "budget": 80,
+      "id": "l011",
+      "operation": "did_transfer",
+      "reset_comparator": true,
+      "slots": 2
+    },
+    {
+      "budget": 80,
+      "id": "l012",
+      "operation": "post_transfer",
+      "reset_comparator": false,
+      "slots": 4
+    },
+    {
+      "budget": 80,
+      "id": "l013",
+      "operation": "post_transfer",
+      "reset_comparator": true,
+      "slots": 4
+    },
+    {
+      "budget": 80,
+      "id": "l014",
+      "operation": "tombstone",
+      "reset_comparator": false,
+      "slots": 4
+    },
+    {
+      "budget": 80,
+      "id": "l015",
+      "operation": "tombstone",
+      "reset_comparator": true,
+      "slots": 4
+    },
+    {
+      "budget": 80,
+      "id": "l016",
+      "operation": "did_transfer",
+      "reset_comparator": false,
+      "slots": 4
+    },
+    {
+      "budget": 80,
+      "id": "l017",
+      "operation": "did_transfer",
+      "reset_comparator": true,
+      "slots": 4
+    },
+    {
+      "budget": 160,
+      "id": "l018",
+      "operation": "post_transfer",
+      "reset_comparator": false,
+      "slots": 1
+    },
+    {
+      "budget": 160,
+      "id": "l019",
+      "operation": "post_transfer",
+      "reset_comparator": true,
+      "slots": 1
+    },
+    {
+      "budget": 160,
+      "id": "l020",
+      "operation": "tombstone",
+      "reset_comparator": false,
+      "slots": 1
+    },
+    {
+      "budget": 160,
+      "id": "l021",
+      "operation": "tombstone",
+      "reset_comparator": true,
+      "slots": 1
+    },
+    {
+      "budget": 160,
+      "id": "l022",
+      "operation": "did_transfer",
+      "reset_comparator": false,
+      "slots": 1
+    },
+    {
+      "budget": 160,
+      "id": "l023",
+      "operation": "did_transfer",
+      "reset_comparator": true,
+      "slots": 1
+    },
+    {
+      "budget": 160,
+      "id": "l024",
+      "operation": "post_transfer",
+      "reset_comparator": false,
+      "slots": 2
+    },
+    {
+      "budget": 160,
+      "id": "l025",
+      "operation": "post_transfer",
+      "reset_comparator": true,
+      "slots": 2
+    },
+    {
+      "budget": 160,
+      "id": "l026",
+      "operation": "tombstone",
+      "reset_comparator": false,
+      "slots": 2
+    },
+    {
+      "budget": 160,
+      "id": "l027",
+      "operation": "tombstone",
+      "reset_comparator": true,
+      "slots": 2
+    },
+    {
+      "budget": 160,
+      "id": "l028",
+      "operation": "did_transfer",
+      "reset_comparator": false,
+      "slots": 2
+    },
+    {
+      "budget": 160,
+      "id": "l029",
+      "operation": "did_transfer",
+      "reset_comparator": true,
+      "slots": 2
+    },
+    {
+      "budget": 160,
+      "id": "l030",
+      "operation": "post_transfer",
+      "reset_comparator": false,
+      "slots": 4
+    },
+    {
+      "budget": 160,
+      "id": "l031",
+      "operation": "post_transfer",
+      "reset_comparator": true,
+      "slots": 4
+    },
+    {
+      "budget": 160,
+      "id": "l032",
+      "operation": "tombstone",
+      "reset_comparator": false,
+      "slots": 4
+    },
+    {
+      "budget": 160,
+      "id": "l033",
+      "operation": "tombstone",
+      "reset_comparator": true,
+      "slots": 4
+    },
+    {
+      "budget": 160,
+      "id": "l034",
+      "operation": "did_transfer",
+      "reset_comparator": false,
+      "slots": 4
+    },
+    {
+      "budget": 160,
+      "id": "l035",
+      "operation": "did_transfer",
+      "reset_comparator": true,
+      "slots": 4
+    }
+  ],
+  "manifest": {
+    "bootstrap_repetitions": 2000,
+    "bootstrap_seed": 99311,
+    "calibration_seeds": [
+      24001,
+      24002,
+      24003,
+      24004
+    ],
+    "confirmation_seeds": [
+      23001,
+      23002,
+      23003,
+      23004,
+      23005,
+      23006,
+      23007,
+      23008,
+      23009,
+      23010,
+      23011,
+      23012,
+      23013,
+      23014,
+      23015,
+      23016,
+      23017,
+      23018,
+      23019,
+      23020,
+      23021,
+      23022,
+      23023,
+      23024,
+      23025,
+      23026,
+      23027,
+      23028,
+      23029,
+      23030
+    ],
+    "evaluation_seeds": [
+      25001,
+      25002,
+      25003,
+      25004,
+      25005,
+      25006,
+      25007,
+      25008,
+      25009,
+      25010,
+      25011,
+      25012,
+      25013,
+      25014,
+      25015,
+      25016,
+      25017,
+      25018,
+      25019,
+      25020
+    ],
+    "hosting": {
+      "backup_per_block": "1/20",
+      "backup_setup": "1/2",
+      "backups": [
+        false,
+        true
+      ],
+      "demand_probabilities": [
+        "1/10",
+        "3/10",
+        "7/10"
+      ],
+      "discount": "19/20",
+      "failure_height": 16,
+      "failures": [
+        "none",
+        "loss"
+      ],
+      "horizon": 48,
+      "initial_reserve": "5",
+      "migration": "1/5",
+      "planning_horizon": 12,
+      "platform_share": "1/4",
+      "responses": [
+        1,
+        3,
+        0
+      ],
+      "support_amount": 20,
+      "unavailable_multipliers": [
+        "0",
+        "1"
+      ]
+    },
+    "lifecycle": {
+      "attempt_probability": "4/5",
+      "budgets": [
+        80,
+        160
+      ],
+      "horizon": 24,
+      "operations": [
+        "post_transfer",
+        "tombstone",
+        "did_transfer"
+      ],
+      "refresh_burn": 2,
+      "refresh_every": 5,
+      "slots": [
+        1,
+        2,
+        4
+      ]
+    },
+    "ranking": {
+      "budgets": [
+        80,
+        160
+      ],
+      "markets": [
+        "fresh_only",
+        "cheap_unused",
+        "cheap_used"
+      ],
+      "slot_modes": [
+        "unit",
+        "chosen"
+      ],
+      "top_k": 3,
+      "wealth_families": [
+        "equal",
+        "heavy_tailed"
+      ]
+    },
+    "reference": "configs/reference_v0_4.json",
+    "version": "study-v0.4-1"
+  },
+  "parameters": {
+    "allow_platform_locks": false,
+    "burn_fraction": "2/5",
+    "decay_fraction": "1/10",
+    "decay_kind": "linear",
+    "decay_per_block": 2,
+    "fee_account": "validator",
+    "max_lock_duration": 100,
+    "min_did_rp": 10,
+    "min_post_rp": 2,
+    "min_support": 3,
+    "post_capacity_per_rp": "1/10",
+    "protocol_version": "0.4",
+    "refresh_fraction": "1/10",
+    "refresh_min_rp": 2,
+    "refresh_policy": "fixed",
+    "refresh_window": 5,
+    "rp_per_coin": 1,
+    "third_party_refresh": true,
+    "transaction_fee": 1
+  },
+  "python": "3.10.6",
+  "ranking_candidates": [
+    {
+      "key": "legacy_owner_only",
+      "kind": "legacy",
+      "legacy": {
+        "acquisition": false,
+        "chunk": 20,
+        "late_topup": 0,
+        "name": "owner_only",
+        "posts": 1,
+        "rp": 10,
+        "separate_wallets": false,
+        "slots": 1,
+        "supporters": 1
+      }
+    },
+    {
+      "key": "legacy_split2",
+      "kind": "legacy",
+      "legacy": {
+        "acquisition": false,
+        "chunk": 20,
+        "late_topup": 0,
+        "name": "split2",
+        "posts": 1,
+        "rp": 10,
+        "separate_wallets": false,
+        "slots": 1,
+        "supporters": 2
+      }
+    },
+    {
+      "key": "legacy_split4",
+      "kind": "legacy",
+      "legacy": {
+        "acquisition": false,
+        "chunk": 10,
+        "late_topup": 0,
+        "name": "split4",
+        "posts": 1,
+        "rp": 10,
+        "separate_wallets": false,
+        "slots": 1,
+        "supporters": 4
+      }
+    },
+    {
+      "key": "legacy_dust8",
+      "kind": "legacy",
+      "legacy": {
+        "acquisition": false,
+        "chunk": 3,
+        "late_topup": 0,
+        "name": "dust8",
+        "posts": 1,
+        "rp": 10,
+        "separate_wallets": false,
+        "slots": 1,
+        "supporters": 8
+      }
+    },
+    {
+      "key": "legacy_high_owner",
+      "kind": "legacy",
+      "legacy": {
+        "acquisition": false,
+        "chunk": 20,
+        "late_topup": 0,
+        "name": "high_owner",
+        "posts": 1,
+        "rp": 60,
+        "separate_wallets": false,
+        "slots": 1,
+        "supporters": 1
+      }
+    },
+    {
+      "key": "legacy_high_split2",
+      "kind": "legacy",
+      "legacy": {
+        "acquisition": false,
+        "chunk": 10,
+        "late_topup": 0,
+        "name": "high_split2",
+        "posts": 1,
+        "rp": 30,
+        "separate_wallets": false,
+        "slots": 1,
+        "supporters": 2
+      }
+    },
+    {
+      "key": "legacy_multi3",
+      "kind": "legacy",
+      "legacy": {
+        "acquisition": false,
+        "chunk": 10,
+        "late_topup": 0,
+        "name": "multi3",
+        "posts": 3,
+        "rp": 10,
+        "separate_wallets": false,
+        "slots": 1,
+        "supporters": 1
+      }
+    },
+    {
+      "key": "legacy_slots4",
+      "kind": "legacy",
+      "legacy": {
+        "acquisition": false,
+        "chunk": 20,
+        "late_topup": 0,
+        "name": "slots4",
+        "posts": 1,
+        "rp": 10,
+        "separate_wallets": false,
+        "slots": 4,
+        "supporters": 1
+      }
+    },
+    {
+      "key": "legacy_slots8",
+      "kind": "legacy",
+      "legacy": {
+        "acquisition": false,
+        "chunk": 20,
+        "late_topup": 0,
+        "name": "slots8",
+        "posts": 1,
+        "rp": 10,
+        "separate_wallets": false,
+        "slots": 8,
+        "supporters": 1
+      }
+    },
+    {
+      "key": "legacy_late_topup",
+      "kind": "legacy",
+      "legacy": {
+        "acquisition": false,
+        "chunk": 20,
+        "late_topup": 20,
+        "name": "late_topup",
+        "posts": 1,
+        "rp": 10,
+        "separate_wallets": false,
+        "slots": 1,
+        "supporters": 1
+      }
+    },
+    {
+      "key": "legacy_acquire2",
+      "kind": "legacy",
+      "legacy": {
+        "acquisition": true,
+        "chunk": 20,
+        "late_topup": 0,
+        "name": "acquire2",
+        "posts": 1,
+        "rp": 10,
+        "separate_wallets": false,
+        "slots": 1,
+        "supporters": 2
+      }
+    },
+    {
+      "key": "legacy_coordinated_wallets",
+      "kind": "legacy",
+      "legacy": {
+        "acquisition": false,
+        "chunk": 10,
+        "late_topup": 0,
+        "name": "coordinated_wallets",
+        "posts": 1,
+        "rp": 10,
+        "separate_wallets": true,
+        "slots": 1,
+        "supporters": 4
+      }
+    },
+    {
+      "acquire": false,
+      "chunk": 13,
+      "greedy": null,
+      "key": "cross_p1_d1_x13",
+      "kind": "new",
+      "posts": 1,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 1,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 25,
+      "greedy": null,
+      "key": "cross_p1_d1_x25",
+      "kind": "new",
+      "posts": 1,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 1,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 13,
+      "greedy": null,
+      "key": "cross_p1_d2_x13",
+      "kind": "new",
+      "posts": 1,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 2,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 25,
+      "greedy": null,
+      "key": "cross_p1_d2_x25",
+      "kind": "new",
+      "posts": 1,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 2,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 13,
+      "greedy": null,
+      "key": "cross_p1_d4_x13",
+      "kind": "new",
+      "posts": 1,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 4,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 25,
+      "greedy": null,
+      "key": "cross_p1_d4_x25",
+      "kind": "new",
+      "posts": 1,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 4,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 13,
+      "greedy": null,
+      "key": "cross_p3_d1_x13",
+      "kind": "new",
+      "posts": 3,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 1,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 25,
+      "greedy": null,
+      "key": "cross_p3_d1_x25",
+      "kind": "new",
+      "posts": 3,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 1,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 13,
+      "greedy": null,
+      "key": "cross_p3_d2_x13",
+      "kind": "new",
+      "posts": 3,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 2,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 25,
+      "greedy": null,
+      "key": "cross_p3_d2_x25",
+      "kind": "new",
+      "posts": 3,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 2,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 13,
+      "greedy": null,
+      "key": "cross_p3_d4_x13",
+      "kind": "new",
+      "posts": 3,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 4,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 25,
+      "greedy": null,
+      "key": "cross_p3_d4_x25",
+      "kind": "new",
+      "posts": 3,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 4,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 13,
+      "greedy": null,
+      "key": "cross_p6_d1_x13",
+      "kind": "new",
+      "posts": 6,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 1,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 25,
+      "greedy": null,
+      "key": "cross_p6_d1_x25",
+      "kind": "new",
+      "posts": 6,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 1,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 13,
+      "greedy": null,
+      "key": "cross_p6_d2_x13",
+      "kind": "new",
+      "posts": 6,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 2,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 25,
+      "greedy": null,
+      "key": "cross_p6_d2_x25",
+      "kind": "new",
+      "posts": 6,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 2,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 13,
+      "greedy": null,
+      "key": "cross_p6_d4_x13",
+      "kind": "new",
+      "posts": 6,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 4,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 25,
+      "greedy": null,
+      "key": "cross_p6_d4_x25",
+      "kind": "new",
+      "posts": 6,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 4,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 25,
+      "greedy": null,
+      "key": "slot_p1_s2",
+      "kind": "new",
+      "posts": 1,
+      "rp": 10,
+      "slots": 2,
+      "supporters": 1,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 25,
+      "greedy": null,
+      "key": "slot_p1_s4",
+      "kind": "new",
+      "posts": 1,
+      "rp": 10,
+      "slots": 4,
+      "supporters": 1,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 25,
+      "greedy": null,
+      "key": "slot_p3_s2",
+      "kind": "new",
+      "posts": 3,
+      "rp": 10,
+      "slots": 2,
+      "supporters": 1,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 25,
+      "greedy": null,
+      "key": "slot_p3_s4",
+      "kind": "new",
+      "posts": 3,
+      "rp": 10,
+      "slots": 4,
+      "supporters": 1,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 13,
+      "greedy": null,
+      "key": "standing_p1_d1_r30",
+      "kind": "new",
+      "posts": 1,
+      "rp": 30,
+      "slots": 1,
+      "supporters": 1,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 13,
+      "greedy": null,
+      "key": "standing_p1_d1_r60",
+      "kind": "new",
+      "posts": 1,
+      "rp": 60,
+      "slots": 1,
+      "supporters": 1,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 13,
+      "greedy": null,
+      "key": "standing_p1_d2_r30",
+      "kind": "new",
+      "posts": 1,
+      "rp": 30,
+      "slots": 1,
+      "supporters": 2,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 13,
+      "greedy": null,
+      "key": "standing_p1_d2_r60",
+      "kind": "new",
+      "posts": 1,
+      "rp": 60,
+      "slots": 1,
+      "supporters": 2,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 13,
+      "greedy": null,
+      "key": "standing_p3_d1_r30",
+      "kind": "new",
+      "posts": 3,
+      "rp": 30,
+      "slots": 1,
+      "supporters": 1,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 13,
+      "greedy": null,
+      "key": "standing_p3_d1_r60",
+      "kind": "new",
+      "posts": 3,
+      "rp": 60,
+      "slots": 1,
+      "supporters": 1,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 13,
+      "greedy": null,
+      "key": "standing_p3_d2_r30",
+      "kind": "new",
+      "posts": 3,
+      "rp": 30,
+      "slots": 1,
+      "supporters": 2,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 13,
+      "greedy": null,
+      "key": "standing_p3_d2_r60",
+      "kind": "new",
+      "posts": 3,
+      "rp": 60,
+      "slots": 1,
+      "supporters": 2,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": true,
+      "chunk": 13,
+      "greedy": null,
+      "key": "buy_p1_d2",
+      "kind": "new",
+      "posts": 1,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 2,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": true,
+      "chunk": 13,
+      "greedy": null,
+      "key": "buy_p1_d4",
+      "kind": "new",
+      "posts": 1,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 4,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": true,
+      "chunk": 13,
+      "greedy": null,
+      "key": "buy_p3_d2",
+      "kind": "new",
+      "posts": 3,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 2,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": true,
+      "chunk": 13,
+      "greedy": null,
+      "key": "buy_p3_d4",
+      "kind": "new",
+      "posts": 3,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 4,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": true,
+      "chunk": 13,
+      "greedy": null,
+      "key": "buy_p6_d2",
+      "kind": "new",
+      "posts": 6,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 2,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": true,
+      "chunk": 13,
+      "greedy": null,
+      "key": "buy_p6_d4",
+      "kind": "new",
+      "posts": 6,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 4,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 13,
+      "greedy": null,
+      "key": "topup_p1_before",
+      "kind": "new",
+      "posts": 1,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 1,
+      "timing": "before",
+      "topup": 20
+    },
+    {
+      "acquire": false,
+      "chunk": 13,
+      "greedy": null,
+      "key": "topup_p1_late",
+      "kind": "new",
+      "posts": 1,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 1,
+      "timing": "late",
+      "topup": 20
+    },
+    {
+      "acquire": false,
+      "chunk": 13,
+      "greedy": null,
+      "key": "topup_p3_before",
+      "kind": "new",
+      "posts": 3,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 1,
+      "timing": "before",
+      "topup": 20
+    },
+    {
+      "acquire": false,
+      "chunk": 13,
+      "greedy": null,
+      "key": "topup_p3_late",
+      "kind": "new",
+      "posts": 3,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 1,
+      "timing": "late",
+      "topup": 20
+    },
+    {
+      "acquire": false,
+      "chunk": 25,
+      "greedy": {
+        "cap": 1,
+        "key": "burn",
+        "kind": "burn",
+        "q": 1,
+        "slot_weight": "0"
+      },
+      "key": "greedy_p3_d2_burn",
+      "kind": "new",
+      "posts": 3,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 2,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 25,
+      "greedy": {
+        "cap": 1,
+        "key": "burn",
+        "kind": "burn",
+        "q": 1,
+        "slot_weight": "0"
+      },
+      "key": "greedy_p6_d4_burn",
+      "kind": "new",
+      "posts": 6,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 4,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 25,
+      "greedy": {
+        "cap": 1,
+        "key": "breadth",
+        "kind": "breadth",
+        "q": 1,
+        "slot_weight": "0"
+      },
+      "key": "greedy_p3_d2_breadth",
+      "kind": "new",
+      "posts": 3,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 2,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 25,
+      "greedy": {
+        "cap": 1,
+        "key": "breadth",
+        "kind": "breadth",
+        "q": 1,
+        "slot_weight": "0"
+      },
+      "key": "greedy_p6_d4_breadth",
+      "kind": "new",
+      "posts": 6,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 4,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 25,
+      "greedy": {
+        "cap": 1,
+        "key": "qual5",
+        "kind": "qual5",
+        "q": 5,
+        "slot_weight": "0"
+      },
+      "key": "greedy_p3_d2_qual5",
+      "kind": "new",
+      "posts": 3,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 2,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 25,
+      "greedy": {
+        "cap": 1,
+        "key": "qual5",
+        "kind": "qual5",
+        "q": 5,
+        "slot_weight": "0"
+      },
+      "key": "greedy_p6_d4_qual5",
+      "kind": "new",
+      "posts": 6,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 4,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 25,
+      "greedy": {
+        "cap": 1,
+        "key": "qual10",
+        "kind": "qual10",
+        "q": 10,
+        "slot_weight": "0"
+      },
+      "key": "greedy_p3_d2_qual10",
+      "kind": "new",
+      "posts": 3,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 2,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 25,
+      "greedy": {
+        "cap": 1,
+        "key": "qual10",
+        "kind": "qual10",
+        "q": 10,
+        "slot_weight": "0"
+      },
+      "key": "greedy_p6_d4_qual10",
+      "kind": "new",
+      "posts": 6,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 4,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 25,
+      "greedy": {
+        "cap": 0,
+        "key": "weight_raw",
+        "kind": "weight_raw",
+        "q": 1,
+        "slot_weight": "0"
+      },
+      "key": "greedy_p3_d2_weight_raw",
+      "kind": "new",
+      "posts": 3,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 2,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 25,
+      "greedy": {
+        "cap": 0,
+        "key": "weight_raw",
+        "kind": "weight_raw",
+        "q": 1,
+        "slot_weight": "0"
+      },
+      "key": "greedy_p6_d4_weight_raw",
+      "kind": "new",
+      "posts": 6,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 4,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 25,
+      "greedy": {
+        "cap": 1,
+        "key": "weight_cap1",
+        "kind": "weight_cap1",
+        "q": 1,
+        "slot_weight": "0"
+      },
+      "key": "greedy_p3_d2_weight_cap1",
+      "kind": "new",
+      "posts": 3,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 2,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 25,
+      "greedy": {
+        "cap": 1,
+        "key": "weight_cap1",
+        "kind": "weight_cap1",
+        "q": 1,
+        "slot_weight": "0"
+      },
+      "key": "greedy_p6_d4_weight_cap1",
+      "kind": "new",
+      "posts": 6,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 4,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 25,
+      "greedy": {
+        "cap": 3,
+        "key": "weight_cap3",
+        "kind": "weight_cap3",
+        "q": 1,
+        "slot_weight": "0"
+      },
+      "key": "greedy_p3_d2_weight_cap3",
+      "kind": "new",
+      "posts": 3,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 2,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 25,
+      "greedy": {
+        "cap": 3,
+        "key": "weight_cap3",
+        "kind": "weight_cap3",
+        "q": 1,
+        "slot_weight": "0"
+      },
+      "key": "greedy_p6_d4_weight_cap3",
+      "kind": "new",
+      "posts": 6,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 4,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 25,
+      "greedy": {
+        "cap": 5,
+        "key": "weight_cap5",
+        "kind": "weight_cap5",
+        "q": 1,
+        "slot_weight": "0"
+      },
+      "key": "greedy_p3_d2_weight_cap5",
+      "kind": "new",
+      "posts": 3,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 2,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 25,
+      "greedy": {
+        "cap": 5,
+        "key": "weight_cap5",
+        "kind": "weight_cap5",
+        "q": 1,
+        "slot_weight": "0"
+      },
+      "key": "greedy_p6_d4_weight_cap5",
+      "kind": "new",
+      "posts": 6,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 4,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 25,
+      "greedy": {
+        "cap": 1,
+        "key": "slots",
+        "kind": "slots",
+        "q": 1,
+        "slot_weight": "0"
+      },
+      "key": "greedy_p3_d2_slots",
+      "kind": "new",
+      "posts": 3,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 2,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 25,
+      "greedy": {
+        "cap": 1,
+        "key": "slots",
+        "kind": "slots",
+        "q": 1,
+        "slot_weight": "0"
+      },
+      "key": "greedy_p6_d4_slots",
+      "kind": "new",
+      "posts": 6,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 4,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 25,
+      "greedy": {
+        "cap": 3,
+        "key": "mix_q1_c3",
+        "kind": "mix",
+        "q": 1,
+        "slot_weight": "0"
+      },
+      "key": "greedy_p3_d2_mix_q1_c3",
+      "kind": "new",
+      "posts": 3,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 2,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 25,
+      "greedy": {
+        "cap": 3,
+        "key": "mix_q1_c3",
+        "kind": "mix",
+        "q": 1,
+        "slot_weight": "0"
+      },
+      "key": "greedy_p6_d4_mix_q1_c3",
+      "kind": "new",
+      "posts": 6,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 4,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 25,
+      "greedy": {
+        "cap": 5,
+        "key": "mix_q1_c5",
+        "kind": "mix",
+        "q": 1,
+        "slot_weight": "0"
+      },
+      "key": "greedy_p3_d2_mix_q1_c5",
+      "kind": "new",
+      "posts": 3,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 2,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 25,
+      "greedy": {
+        "cap": 5,
+        "key": "mix_q1_c5",
+        "kind": "mix",
+        "q": 1,
+        "slot_weight": "0"
+      },
+      "key": "greedy_p6_d4_mix_q1_c5",
+      "kind": "new",
+      "posts": 6,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 4,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 25,
+      "greedy": {
+        "cap": 3,
+        "key": "mix_q5_c3",
+        "kind": "mix",
+        "q": 5,
+        "slot_weight": "0"
+      },
+      "key": "greedy_p3_d2_mix_q5_c3",
+      "kind": "new",
+      "posts": 3,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 2,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 25,
+      "greedy": {
+        "cap": 3,
+        "key": "mix_q5_c3",
+        "kind": "mix",
+        "q": 5,
+        "slot_weight": "0"
+      },
+      "key": "greedy_p6_d4_mix_q5_c3",
+      "kind": "new",
+      "posts": 6,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 4,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 25,
+      "greedy": {
+        "cap": 5,
+        "key": "mix_q5_c5",
+        "kind": "mix",
+        "q": 5,
+        "slot_weight": "0"
+      },
+      "key": "greedy_p3_d2_mix_q5_c5",
+      "kind": "new",
+      "posts": 3,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 2,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 25,
+      "greedy": {
+        "cap": 5,
+        "key": "mix_q5_c5",
+        "kind": "mix",
+        "q": 5,
+        "slot_weight": "0"
+      },
+      "key": "greedy_p6_d4_mix_q5_c5",
+      "kind": "new",
+      "posts": 6,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 4,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 25,
+      "greedy": {
+        "cap": 3,
+        "key": "mix_q10_c3",
+        "kind": "mix",
+        "q": 10,
+        "slot_weight": "0"
+      },
+      "key": "greedy_p3_d2_mix_q10_c3",
+      "kind": "new",
+      "posts": 3,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 2,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 25,
+      "greedy": {
+        "cap": 3,
+        "key": "mix_q10_c3",
+        "kind": "mix",
+        "q": 10,
+        "slot_weight": "0"
+      },
+      "key": "greedy_p6_d4_mix_q10_c3",
+      "kind": "new",
+      "posts": 6,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 4,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 25,
+      "greedy": {
+        "cap": 5,
+        "key": "mix_q10_c5",
+        "kind": "mix",
+        "q": 10,
+        "slot_weight": "0"
+      },
+      "key": "greedy_p3_d2_mix_q10_c5",
+      "kind": "new",
+      "posts": 3,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 2,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 25,
+      "greedy": {
+        "cap": 5,
+        "key": "mix_q10_c5",
+        "kind": "mix",
+        "q": 10,
+        "slot_weight": "0"
+      },
+      "key": "greedy_p6_d4_mix_q10_c5",
+      "kind": "new",
+      "posts": 6,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 4,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 25,
+      "greedy": {
+        "cap": 3,
+        "key": "full_s1_2",
+        "kind": "mix",
+        "q": 5,
+        "slot_weight": "1/2"
+      },
+      "key": "greedy_p3_d2_full_s1_2",
+      "kind": "new",
+      "posts": 3,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 2,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 25,
+      "greedy": {
+        "cap": 3,
+        "key": "full_s1_2",
+        "kind": "mix",
+        "q": 5,
+        "slot_weight": "1/2"
+      },
+      "key": "greedy_p6_d4_full_s1_2",
+      "kind": "new",
+      "posts": 6,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 4,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 25,
+      "greedy": {
+        "cap": 3,
+        "key": "full_s1",
+        "kind": "mix",
+        "q": 5,
+        "slot_weight": "1"
+      },
+      "key": "greedy_p3_d2_full_s1",
+      "kind": "new",
+      "posts": 3,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 2,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 25,
+      "greedy": {
+        "cap": 3,
+        "key": "full_s1",
+        "kind": "mix",
+        "q": 5,
+        "slot_weight": "1"
+      },
+      "key": "greedy_p6_d4_full_s1",
+      "kind": "new",
+      "posts": 6,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 4,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 25,
+      "greedy": {
+        "cap": 3,
+        "key": "full_s2",
+        "kind": "mix",
+        "q": 5,
+        "slot_weight": "2"
+      },
+      "key": "greedy_p3_d2_full_s2",
+      "kind": "new",
+      "posts": 3,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 2,
+      "timing": "before",
+      "topup": 0
+    },
+    {
+      "acquire": false,
+      "chunk": 25,
+      "greedy": {
+        "cap": 3,
+        "key": "full_s2",
+        "kind": "mix",
+        "q": 5,
+        "slot_weight": "2"
+      },
+      "key": "greedy_p6_d4_full_s2",
+      "kind": "new",
+      "posts": 6,
+      "rp": 10,
+      "slots": 1,
+      "supporters": 4,
+      "timing": "before",
+      "topup": 0
+    }
+  ],
+  "ranking_contexts": [
+    {
+      "budget": 80,
+      "id": "r000",
+      "market": "fresh_only",
+      "slot_mode": "unit",
+      "wealth_family": "equal"
+    },
+    {
+      "budget": 80,
+      "id": "r001",
+      "market": "fresh_only",
+      "slot_mode": "chosen",
+      "wealth_family": "equal"
+    },
+    {
+      "budget": 80,
+      "id": "r002",
+      "market": "cheap_unused",
+      "slot_mode": "unit",
+      "wealth_family": "equal"
+    },
+    {
+      "budget": 80,
+      "id": "r003",
+      "market": "cheap_unused",
+      "slot_mode": "chosen",
+      "wealth_family": "equal"
+    },
+    {
+      "budget": 80,
+      "id": "r004",
+      "market": "cheap_used",
+      "slot_mode": "unit",
+      "wealth_family": "equal"
+    },
+    {
+      "budget": 80,
+      "id": "r005",
+      "market": "cheap_used",
+      "slot_mode": "chosen",
+      "wealth_family": "equal"
+    },
+    {
+      "budget": 80,
+      "id": "r006",
+      "market": "fresh_only",
+      "slot_mode": "unit",
+      "wealth_family": "heavy_tailed"
+    },
+    {
+      "budget": 80,
+      "id": "r007",
+      "market": "fresh_only",
+      "slot_mode": "chosen",
+      "wealth_family": "heavy_tailed"
+    },
+    {
+      "budget": 80,
+      "id": "r008",
+      "market": "cheap_unused",
+      "slot_mode": "unit",
+      "wealth_family": "heavy_tailed"
+    },
+    {
+      "budget": 80,
+      "id": "r009",
+      "market": "cheap_unused",
+      "slot_mode": "chosen",
+      "wealth_family": "heavy_tailed"
+    },
+    {
+      "budget": 80,
+      "id": "r010",
+      "market": "cheap_used",
+      "slot_mode": "unit",
+      "wealth_family": "heavy_tailed"
+    },
+    {
+      "budget": 80,
+      "id": "r011",
+      "market": "cheap_used",
+      "slot_mode": "chosen",
+      "wealth_family": "heavy_tailed"
+    },
+    {
+      "budget": 160,
+      "id": "r012",
+      "market": "fresh_only",
+      "slot_mode": "unit",
+      "wealth_family": "equal"
+    },
+    {
+      "budget": 160,
+      "id": "r013",
+      "market": "fresh_only",
+      "slot_mode": "chosen",
+      "wealth_family": "equal"
+    },
+    {
+      "budget": 160,
+      "id": "r014",
+      "market": "cheap_unused",
+      "slot_mode": "unit",
+      "wealth_family": "equal"
+    },
+    {
+      "budget": 160,
+      "id": "r015",
+      "market": "cheap_unused",
+      "slot_mode": "chosen",
+      "wealth_family": "equal"
+    },
+    {
+      "budget": 160,
+      "id": "r016",
+      "market": "cheap_used",
+      "slot_mode": "unit",
+      "wealth_family": "equal"
+    },
+    {
+      "budget": 160,
+      "id": "r017",
+      "market": "cheap_used",
+      "slot_mode": "chosen",
+      "wealth_family": "equal"
+    },
+    {
+      "budget": 160,
+      "id": "r018",
+      "market": "fresh_only",
+      "slot_mode": "unit",
+      "wealth_family": "heavy_tailed"
+    },
+    {
+      "budget": 160,
+      "id": "r019",
+      "market": "fresh_only",
+      "slot_mode": "chosen",
+      "wealth_family": "heavy_tailed"
+    },
+    {
+      "budget": 160,
+      "id": "r020",
+      "market": "cheap_unused",
+      "slot_mode": "unit",
+      "wealth_family": "heavy_tailed"
+    },
+    {
+      "budget": 160,
+      "id": "r021",
+      "market": "cheap_unused",
+      "slot_mode": "chosen",
+      "wealth_family": "heavy_tailed"
+    },
+    {
+      "budget": 160,
+      "id": "r022",
+      "market": "cheap_used",
+      "slot_mode": "unit",
+      "wealth_family": "heavy_tailed"
+    },
+    {
+      "budget": 160,
+      "id": "r023",
+      "market": "cheap_used",
+      "slot_mode": "chosen",
+      "wealth_family": "heavy_tailed"
+    }
+  ],
+  "ranking_policies": [
+    {
+      "cap": 1,
+      "key": "burn",
+      "kind": "burn",
+      "q": 1,
+      "slot_weight": "0"
+    },
+    {
+      "cap": 1,
+      "key": "breadth",
+      "kind": "breadth",
+      "q": 1,
+      "slot_weight": "0"
+    },
+    {
+      "cap": 1,
+      "key": "qual5",
+      "kind": "qual5",
+      "q": 5,
+      "slot_weight": "0"
+    },
+    {
+      "cap": 1,
+      "key": "qual10",
+      "kind": "qual10",
+      "q": 10,
+      "slot_weight": "0"
+    },
+    {
+      "cap": 0,
+      "key": "weight_raw",
+      "kind": "weight_raw",
+      "q": 1,
+      "slot_weight": "0"
+    },
+    {
+      "cap": 1,
+      "key": "weight_cap1",
+      "kind": "weight_cap1",
+      "q": 1,
+      "slot_weight": "0"
+    },
+    {
+      "cap": 3,
+      "key": "weight_cap3",
+      "kind": "weight_cap3",
+      "q": 1,
+      "slot_weight": "0"
+    },
+    {
+      "cap": 5,
+      "key": "weight_cap5",
+      "kind": "weight_cap5",
+      "q": 1,
+      "slot_weight": "0"
+    },
+    {
+      "cap": 1,
+      "key": "slots",
+      "kind": "slots",
+      "q": 1,
+      "slot_weight": "0"
+    },
+    {
+      "cap": 3,
+      "key": "mix_q1_c3",
+      "kind": "mix",
+      "q": 1,
+      "slot_weight": "0"
+    },
+    {
+      "cap": 5,
+      "key": "mix_q1_c5",
+      "kind": "mix",
+      "q": 1,
+      "slot_weight": "0"
+    },
+    {
+      "cap": 3,
+      "key": "mix_q5_c3",
+      "kind": "mix",
+      "q": 5,
+      "slot_weight": "0"
+    },
+    {
+      "cap": 5,
+      "key": "mix_q5_c5",
+      "kind": "mix",
+      "q": 5,
+      "slot_weight": "0"
+    },
+    {
+      "cap": 3,
+      "key": "mix_q10_c3",
+      "kind": "mix",
+      "q": 10,
+      "slot_weight": "0"
+    },
+    {
+      "cap": 5,
+      "key": "mix_q10_c5",
+      "kind": "mix",
+      "q": 10,
+      "slot_weight": "0"
+    },
+    {
+      "cap": 3,
+      "key": "full_s1_2",
+      "kind": "mix",
+      "q": 5,
+      "slot_weight": "1/2"
+    },
+    {
+      "cap": 3,
+      "key": "full_s1",
+      "kind": "mix",
+      "q": 5,
+      "slot_weight": "1"
+    },
+    {
+      "cap": 3,
+      "key": "full_s2",
+      "kind": "mix",
+      "q": 5,
+      "slot_weight": "2"
+    }
+  ],
+  "source_sha256": {
+    "configs/reference_v0_4.json": "4c7dd0c6af2f4adfe68aaf8f5b2b122f31830d7acd5316cfc1dae72c323a10de",
+    "social_protocol/__init__.py": "f4f76c6d0042b5e69c5695813fa8abf8d190827d0850cb55649ee6023f30e32f",
+    "social_protocol/followup_hosting.py": "01bb80a936eabe537e942286848a59404b82b47c3461e54972a0d2893ac6c56d",
+    "social_protocol/followup_ranking.py": "f9c8b002067d9bd8748fc53fd996421de499fe7e6e7a41157697860855c93279",
+    "social_protocol/followup_resources.py": "0a5d5f1ef033052183587c8903ad8718da97105bc4a060178fc1d1ad4154489e",
+    "social_protocol/hosting.py": "b7179b651aaa3017a7110870afd5cbf98dcb549762ae7d724f50bcfaebfe8956",
+    "social_protocol/market.py": "960d7f33b695e12c3c604db457ecde03b68aeacf57adc371192f732f29d78319",
+    "social_protocol/model.py": "e267a4b64ef8b475c3b30097f34b6ba7c98979f1cae7699949afe7f81a88f37b",
+    "social_protocol/model_v0_4.py": "e7fc2822ffeb11cb91e417759058423e4d6cc8b02fcb3f4827c3a863fe4fd53f",
+    "social_protocol/pilot.py": "31cc0617d19d2a3f18298736a1c0f0c996083a376e23e49ec1a15aea3fcf381f",
+    "social_protocol/support_signals.py": "01ad27f432f77c47d54fb642f71417b654b27cebe39fc737cffd7fa1025664c3",
+    "social_protocol/support_slots.py": "f70c6b4caedb985f1df0e4d4d9d799c329f2ccf665f60a00c3ba5183833ba71e",
+    "social_protocol/workloads.py": "90da709150e04b016e302bc4ce9b5560c9461068f475c095ec0076b3c20405d5",
+    "configs/study.json": "e76fad203ae8238355392aa588d1e2d8c27bf6c5a445ffc3e945341991ef6c3c"
+  },
+  "record_type": "Package parameters, executed context catalogs and hashes of the packaged source subset",
+  "original_launch_sha256": "e73a67730283cf249d7763f45e70759d4e351a9a9831857c817635aa86caa9e0"
+}

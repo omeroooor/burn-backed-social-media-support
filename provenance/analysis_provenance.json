@@ -1,0 +1,19 @@
+{
+  "python": "3.10.6",
+  "numpy": "1.24.2",
+  "matplotlib": "3.10.8",
+  "bootstrap": "numpy default_rng, 2000 whole-run resamples, percentile 2.5/97.5",
+  "record_type": "Package metadata for the completed saved-data analysis",
+  "original_analysis_sha256": "faa93772946551c02e5aedff903bd10e00d98fa2f41042a28142db2077d3cb28",
+  "input_sha256": {
+    "data/hosting/confirmation.jsonl": "bbc094cb475419ef0ca9b4a8ba22027f15b926164a59546febd029aa43da0513",
+    "data/hosting/evaluation.jsonl": "90ec3eadd5c90b7674e08317c6080d5b2faabcff54fc40639367804762fc1209",
+    "data/lifecycle/confirmation.jsonl": "87b93eccb5ba6bf72683d0f4a7c7a5a7155c669f219f20a28f384018d11173d5",
+    "data/lifecycle/evaluation.jsonl": "d62e1e677985fb2344ccfa1991351f76debcd79ab4330be63ed46505d4dead59",
+    "data/ranking/calibration.jsonl": "8ac8a50c855954d2178f28c202c44169b009cdd133476a1ff1d8cb30ffd58e56",
+    "data/ranking/confirmation.jsonl": "4d498db062963ae2a70ccf85d3376a5593968a9b3345c8dfa50ba9efeb7a46a8",
+    "data/ranking/evaluation.jsonl": "3665e442b03a9a07bd8a0a1cf116def75211783ec51d5d4436e9c8484320453e",
+    "data/ranking/selection.seal.json": "38e3d84eb6f77df6451b2dd355641f4cf4cd2042cbbe6493553dafccff8ab5c4",
+    "data/ranking/selection.sealed.json": "73173a1af83bdf73c5f75cebc2469ec259130dcb73325145645c57841442cb3e"
+  }
+}

@@ -1,0 +1,743 @@
+{
+  "scope": "Descriptive statistics for the chapter; calculated from saved observations.",
+  "experiments_rerun": false,
+  "lifecycle_cost_definition": "Mean across runs of (spent / created); fixed funding schedule; not an optimized attack price.",
+  "lifecycle_costs": [
+    {
+      "context": {
+        "budget": 160,
+        "id": "l018",
+        "operation": "post_transfer",
+        "reset_comparator": false,
+        "slots": 1
+      },
+      "n": 30,
+      "means_exact": {
+        "created": "4",
+        "spent": "69",
+        "remaining": "91",
+        "burn": "56",
+        "fees": "13"
+      },
+      "cost_per_creation_exact": "69/4",
+      "cost_per_creation_decimal": "17.25",
+      "display_cost_per_creation": "17.25"
+    },
+    {
+      "context": {
+        "budget": 160,
+        "id": "l019",
+        "operation": "post_transfer",
+        "reset_comparator": true,
+        "slots": 1
+      },
+      "n": 30,
+      "means_exact": {
+        "created": "286/15",
+        "spent": "1939/15",
+        "remaining": "461/15",
+        "burn": "1292/15",
+        "fees": "647/15"
+      },
+      "cost_per_creation_exact": "274054778399/40156716600",
+      "cost_per_creation_decimal": "6.824631135280617041284695074",
+      "display_cost_per_creation": "6.82"
+    },
+    {
+      "context": {
+        "budget": 160,
+        "id": "l020",
+        "operation": "tombstone",
+        "reset_comparator": false,
+        "slots": 1
+      },
+      "n": 30,
+      "means_exact": {
+        "created": "4",
+        "spent": "69",
+        "remaining": "91",
+        "burn": "56",
+        "fees": "13"
+      },
+      "cost_per_creation_exact": "69/4",
+      "cost_per_creation_decimal": "17.25",
+      "display_cost_per_creation": "17.25"
+    },
+    {
+      "context": {
+        "budget": 160,
+        "id": "l021",
+        "operation": "tombstone",
+        "reset_comparator": true,
+        "slots": 1
+      },
+      "n": 30,
+      "means_exact": {
+        "created": "286/15",
+        "spent": "1939/15",
+        "remaining": "461/15",
+        "burn": "1292/15",
+        "fees": "647/15"
+      },
+      "cost_per_creation_exact": "274054778399/40156716600",
+      "cost_per_creation_decimal": "6.824631135280617041284695074",
+      "display_cost_per_creation": "6.82"
+    },
+    {
+      "context": {
+        "budget": 160,
+        "id": "l022",
+        "operation": "did_transfer",
+        "reset_comparator": false,
+        "slots": 1
+      },
+      "n": 30,
+      "means_exact": {
+        "created": "4",
+        "spent": "693/10",
+        "remaining": "907/10",
+        "burn": "56",
+        "fees": "133/10"
+      },
+      "cost_per_creation_exact": "693/40",
+      "cost_per_creation_decimal": "17.325",
+      "display_cost_per_creation": "17.33"
+    },
+    {
+      "context": {
+        "budget": 160,
+        "id": "l023",
+        "operation": "did_transfer",
+        "reset_comparator": true,
+        "slots": 1
+      },
+      "n": 30,
+      "means_exact": {
+        "created": "19",
+        "spent": "4357/30",
+        "remaining": "443/30",
+        "burn": "86",
+        "fees": "1777/30"
+      },
+      "cost_per_creation_exact": "6708607091/872972100",
+      "cost_per_creation_decimal": "7.684789801415188412092436860",
+      "display_cost_per_creation": "7.68"
+    }
+  ],
+  "permanent_capacity_checks": [
+    {
+      "context": {
+        "budget": 80,
+        "id": "l000",
+        "operation": "post_transfer",
+        "reset_comparator": false,
+        "slots": 1
+      },
+      "n": 30,
+      "maximum_current_slot_capacity": 4,
+      "creation_bound": 4,
+      "observed_created": [
+        4
+      ]
+    },
+    {
+      "context": {
+        "budget": 80,
+        "id": "l002",
+        "operation": "tombstone",
+        "reset_comparator": false,
+        "slots": 1
+      },
+      "n": 30,
+      "maximum_current_slot_capacity": 4,
+      "creation_bound": 4,
+      "observed_created": [
+        4
+      ]
+    },
+    {
+      "context": {
+        "budget": 80,
+        "id": "l004",
+        "operation": "did_transfer",
+        "reset_comparator": false,
+        "slots": 1
+      },
+      "n": 30,
+      "maximum_current_slot_capacity": 4,
+      "creation_bound": 4,
+      "observed_created": [
+        4
+      ]
+    },
+    {
+      "context": {
+        "budget": 80,
+        "id": "l006",
+        "operation": "post_transfer",
+        "reset_comparator": false,
+        "slots": 2
+      },
+      "n": 30,
+      "maximum_current_slot_capacity": 4,
+      "creation_bound": 2,
+      "observed_created": [
+        2
+      ]
+    },
+    {
+      "context": {
+        "budget": 80,
+        "id": "l008",
+        "operation": "tombstone",
+        "reset_comparator": false,
+        "slots": 2
+      },
+      "n": 30,
+      "maximum_current_slot_capacity": 4,
+      "creation_bound": 2,
+      "observed_created": [
+        2
+      ]
+    },
+    {
+      "context": {
+        "budget": 80,
+        "id": "l010",
+        "operation": "did_transfer",
+        "reset_comparator": false,
+        "slots": 2
+      },
+      "n": 30,
+      "maximum_current_slot_capacity": 4,
+      "creation_bound": 2,
+      "observed_created": [
+        2
+      ]
+    },
+    {
+      "context": {
+        "budget": 80,
+        "id": "l012",
+        "operation": "post_transfer",
+        "reset_comparator": false,
+        "slots": 4
+      },
+      "n": 30,
+      "maximum_current_slot_capacity": 4,
+      "creation_bound": 1,
+      "observed_created": [
+        1
+      ]
+    },
+    {
+      "context": {
+        "budget": 80,
+        "id": "l014",
+        "operation": "tombstone",
+        "reset_comparator": false,
+        "slots": 4
+      },
+      "n": 30,
+      "maximum_current_slot_capacity": 4,
+      "creation_bound": 1,
+      "observed_created": [
+        1
+      ]
+    },
+    {
+      "context": {
+        "budget": 80,
+        "id": "l016",
+        "operation": "did_transfer",
+        "reset_comparator": false,
+        "slots": 4
+      },
+      "n": 30,
+      "maximum_current_slot_capacity": 4,
+      "creation_bound": 1,
+      "observed_created": [
+        1
+      ]
+    },
+    {
+      "context": {
+        "budget": 160,
+        "id": "l018",
+        "operation": "post_transfer",
+        "reset_comparator": false,
+        "slots": 1
+      },
+      "n": 30,
+      "maximum_current_slot_capacity": 4,
+      "creation_bound": 4,
+      "observed_created": [
+        4
+      ]
+    },
+    {
+      "context": {
+        "budget": 160,
+        "id": "l020",
+        "operation": "tombstone",
+        "reset_comparator": false,
+        "slots": 1
+      },
+      "n": 30,
+      "maximum_current_slot_capacity": 4,
+      "creation_bound": 4,
+      "observed_created": [
+        4
+      ]
+    },
+    {
+      "context": {
+        "budget": 160,
+        "id": "l022",
+        "operation": "did_transfer",
+        "reset_comparator": false,
+        "slots": 1
+      },
+      "n": 30,
+      "maximum_current_slot_capacity": 4,
+      "creation_bound": 4,
+      "observed_created": [
+        4
+      ]
+    },
+    {
+      "context": {
+        "budget": 160,
+        "id": "l024",
+        "operation": "post_transfer",
+        "reset_comparator": false,
+        "slots": 2
+      },
+      "n": 30,
+      "maximum_current_slot_capacity": 4,
+      "creation_bound": 2,
+      "observed_created": [
+        2
+      ]
+    },
+    {
+      "context": {
+        "budget": 160,
+        "id": "l026",
+        "operation": "tombstone",
+        "reset_comparator": false,
+        "slots": 2
+      },
+      "n": 30,
+      "maximum_current_slot_capacity": 4,
+      "creation_bound": 2,
+      "observed_created": [
+        2
+      ]
+    },
+    {
+      "context": {
+        "budget": 160,
+        "id": "l028",
+        "operation": "did_transfer",
+        "reset_comparator": false,
+        "slots": 2
+      },
+      "n": 30,
+      "maximum_current_slot_capacity": 4,
+      "creation_bound": 2,
+      "observed_created": [
+        2
+      ]
+    },
+    {
+      "context": {
+        "budget": 160,
+        "id": "l030",
+        "operation": "post_transfer",
+        "reset_comparator": false,
+        "slots": 4
+      },
+      "n": 30,
+      "maximum_current_slot_capacity": 4,
+      "creation_bound": 1,
+      "observed_created": [
+        1
+      ]
+    },
+    {
+      "context": {
+        "budget": 160,
+        "id": "l032",
+        "operation": "tombstone",
+        "reset_comparator": false,
+        "slots": 4
+      },
+      "n": 30,
+      "maximum_current_slot_capacity": 4,
+      "creation_bound": 1,
+      "observed_created": [
+        1
+      ]
+    },
+    {
+      "context": {
+        "budget": 160,
+        "id": "l034",
+        "operation": "did_transfer",
+        "reset_comparator": false,
+        "slots": 4
+      },
+      "n": 30,
+      "maximum_current_slot_capacity": 4,
+      "creation_bound": 1,
+      "observed_created": [
+        1
+      ]
+    }
+  ],
+  "low_demand_hosting": [
+    {
+      "context": {
+        "backup": true,
+        "cost_multiplier": 1,
+        "failure": "none",
+        "id": "h002",
+        "multiplier": "0",
+        "planning": 12,
+        "probability": "1/10",
+        "response": 1,
+        "share": "1/4"
+      },
+      "n": 30,
+      "mean_availability_exact": "0",
+      "observed_availability_exact": [
+        "0"
+      ]
+    },
+    {
+      "context": {
+        "backup": true,
+        "cost_multiplier": 1,
+        "failure": "none",
+        "id": "h006",
+        "multiplier": "1",
+        "planning": 12,
+        "probability": "1/10",
+        "response": 1,
+        "share": "1/4"
+      },
+      "n": 30,
+      "mean_availability_exact": "0",
+      "observed_availability_exact": [
+        "0"
+      ]
+    },
+    {
+      "context": {
+        "backup": true,
+        "cost_multiplier": 1,
+        "failure": "none",
+        "id": "h026",
+        "multiplier": "0",
+        "planning": 12,
+        "probability": "1/10",
+        "response": 3,
+        "share": "1/4"
+      },
+      "n": 30,
+      "mean_availability_exact": "0",
+      "observed_availability_exact": [
+        "0"
+      ]
+    },
+    {
+      "context": {
+        "backup": true,
+        "cost_multiplier": 1,
+        "failure": "none",
+        "id": "h030",
+        "multiplier": "1",
+        "planning": 12,
+        "probability": "1/10",
+        "response": 3,
+        "share": "1/4"
+      },
+      "n": 30,
+      "mean_availability_exact": "11/36",
+      "observed_availability_exact": [
+        "5/16",
+        "5/24"
+      ]
+    },
+    {
+      "context": {
+        "backup": true,
+        "cost_multiplier": 1,
+        "failure": "none",
+        "id": "h050",
+        "multiplier": "0",
+        "planning": 12,
+        "probability": "1/10",
+        "response": 0,
+        "share": "1/4"
+      },
+      "n": 30,
+      "mean_availability_exact": "0",
+      "observed_availability_exact": [
+        "0"
+      ]
+    },
+    {
+      "context": {
+        "backup": true,
+        "cost_multiplier": 1,
+        "failure": "none",
+        "id": "h054",
+        "multiplier": "1",
+        "planning": 12,
+        "probability": "1/10",
+        "response": 0,
+        "share": "1/4"
+      },
+      "n": 30,
+      "mean_availability_exact": "0",
+      "observed_availability_exact": [
+        "0"
+      ]
+    }
+  ],
+  "table5_repeated_availability": [
+    {
+      "context": {
+        "backup": true,
+        "cost_multiplier": 1,
+        "failure": "none",
+        "id": "h022",
+        "multiplier": "1",
+        "planning": 12,
+        "probability": "7/10",
+        "response": 1,
+        "share": "1/4"
+      },
+      "n": 30,
+      "mean_availability_exact": "47/48",
+      "observed_availability_exact": [
+        "47/48"
+      ]
+    },
+    {
+      "context": {
+        "backup": true,
+        "cost_multiplier": 1,
+        "failure": "none",
+        "id": "h046",
+        "multiplier": "1",
+        "planning": 12,
+        "probability": "7/10",
+        "response": 3,
+        "share": "1/4"
+      },
+      "n": 30,
+      "mean_availability_exact": "5/16",
+      "observed_availability_exact": [
+        "5/16"
+      ]
+    },
+    {
+      "context": {
+        "backup": true,
+        "cost_multiplier": 1,
+        "failure": "none",
+        "id": "h070",
+        "multiplier": "1",
+        "planning": 12,
+        "probability": "7/10",
+        "response": 0,
+        "share": "1/4"
+      },
+      "n": 30,
+      "mean_availability_exact": "0",
+      "observed_availability_exact": [
+        "0"
+      ]
+    }
+  ],
+  "table3_context": {
+    "budget": 160,
+    "id": "r013",
+    "market": "fresh_only",
+    "slot_mode": "chosen",
+    "wealth_family": "equal"
+  },
+  "table3": [
+    {
+      "policy": "burn",
+      "baseline_attacker": {
+        "high": 2.85,
+        "low": 2.533333333333333,
+        "mean": 2.7,
+        "n": 30
+      },
+      "expanded_attacker": {
+        "high": 2.85,
+        "low": 2.533333333333333,
+        "mean": 2.7,
+        "n": 30
+      },
+      "expanded_newcomer": {
+        "high": 0.23333333333333334,
+        "low": 0.0,
+        "mean": 0.1,
+        "n": 30
+      }
+    },
+    {
+      "policy": "breadth",
+      "baseline_attacker": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 30
+      },
+      "expanded_attacker": {
+        "high": 1.4262003968253973,
+        "low": 0.9892410714285713,
+        "mean": 1.2130952380952384,
+        "n": 30
+      },
+      "expanded_newcomer": {
+        "high": 0.8206448412698413,
+        "low": 0.4725744047619048,
+        "mean": 0.6422619047619046,
+        "n": 30
+      }
+    },
+    {
+      "policy": "qual5",
+      "baseline_attacker": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 30
+      },
+      "expanded_attacker": {
+        "high": 3.0,
+        "low": 2.85,
+        "mean": 2.941666666666667,
+        "n": 30
+      },
+      "expanded_newcomer": {
+        "high": 0.075,
+        "low": 0.0,
+        "mean": 0.025,
+        "n": 30
+      }
+    },
+    {
+      "policy": "qual10",
+      "baseline_attacker": {
+        "high": 3.0,
+        "low": 3.0,
+        "mean": 3.0,
+        "n": 30
+      },
+      "expanded_attacker": {
+        "high": 3.0,
+        "low": 3.0,
+        "mean": 3.0,
+        "n": 30
+      },
+      "expanded_newcomer": {
+        "high": 0.0,
+        "low": 0.0,
+        "mean": 0.0,
+        "n": 30
+      }
+    },
+    {
+      "policy": "weight_cap3",
+      "baseline_attacker": {
+        "high": 3.0,
+        "low": 2.95,
+        "mean": 2.9833333333333334,
+        "n": 30
+      },
+      "expanded_attacker": {
+        "high": 3.0,
+        "low": 2.95,
+        "mean": 2.9833333333333334,
+        "n": 30
+      },
+      "expanded_newcomer": {
+        "high": 0.0,
+        "low": 0.0,
+        "mean": 0.0,
+        "n": 30
+      }
+    },
+    {
+      "policy": "mix_q5_c3",
+      "baseline_attacker": {
+        "high": 2.933333333333333,
+        "low": 2.566666666666667,
+        "mean": 2.7666666666666666,
+        "n": 30
+      },
+      "expanded_attacker": {
+        "high": 2.933333333333333,
+        "low": 2.566666666666667,
+        "mean": 2.7666666666666666,
+        "n": 30
+      },
+      "expanded_newcomer": {
+        "high": 0.23333333333333334,
+        "low": 0.0,
+        "mean": 0.1,
+        "n": 30
+      }
+    },
+    {
+      "policy": "full_s1",
+      "baseline_attacker": {
+        "high": 2.8666666666666667,
+        "low": 2.5,
+        "mean": 2.7,
+        "n": 30
+      },
+      "expanded_attacker": {
+        "high": 2.8666666666666667,
+        "low": 2.5,
+        "mean": 2.7,
+        "n": 30
+      },
+      "expanded_newcomer": {
+        "high": 0.23333333333333334,
+        "low": 0.0,
+        "mean": 0.1,
+        "n": 30
+      }
+    },
+    {
+      "policy": "slots",
+      "baseline_attacker": {
+        "high": 1.0,
+        "low": 1.0,
+        "mean": 1.0,
+        "n": 30
+      },
+      "expanded_attacker": {
+        "high": 3.0,
+        "low": 3.0,
+        "mean": 3.0,
+        "n": 30
+      },
+      "expanded_newcomer": {
+        "high": 0.0,
+        "low": 0.0,
+        "mean": 0.0,
+        "n": 30
+      }
+    }
+  ]
+}
